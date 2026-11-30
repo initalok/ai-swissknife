@@ -2,7 +2,7 @@
 
 # System Status & Upstream Momentum Ledger
 
-Snapshot date: **2026-11-28** · Tracked entries: **68** (68 eligible for `llms.txt`) · Workflow slots: **13** · Active decisions: **10**.
+Snapshot date: **2026-11-30** · Tracked entries: **68** (68 eligible for `llms.txt`) · Workflow slots: **13** · Active decisions: **10**.
 
 This ledger is maintained automatically by the rolling link and upstream release verifier. Healthy handbook pages stay quiet; release updates, stale links, and flagged decisions collect here.
 
@@ -10,12 +10,18 @@ This ledger is maintained automatically by the rolling link and upstream release
 
 | Signal | Count | Meaning |
 | :--- | :---: | :--- |
-| Upstream release updates | 0 | Tracked anchor shipped a newer GitHub release than last reviewed. |
+| Upstream release updates | 1 | Tracked anchor shipped a newer GitHub release than last reviewed. |
 | Decision records to review | 0 | An accepted ADR's anchor degraded, went stale, or had a breaking release. |
 | Upstream dependency alerts | 0 | A base model or harness adapted by a LoRA has changed or degraded. |
 | Needs re-verification | 0 | Past review window; automatically omitted from `llms.txt`. |
 | Approaching review window | 0 | Past 75% of scheduled review interval; still active. |
 | Degraded / retirement queue | 0 | Upstream archived or unreachable for 3+ checks. |
+
+## Queued Upstream Release Updates
+
+| Anchor | Last Reviewed | Latest Upstream | Breaking Keyword? |
+| :--- | :--- | :--- | :---: |
+| [Laya 0.5 (Multimodal System-1 Decision Model)](https://github.com/NandhaKishorM/laya) | `v0.5.6` | `v0.5.7` | No |
 
 ## Core Registry Entries
 
@@ -68,7 +74,7 @@ This ledger is maintained automatically by the rolling link and upstream release
 | [Gemma 4 Family (12B Tri-Modal & 26B-A4B Vision)](https://ai.google.dev/gemma) | `model` | `fresh` | 2026-11-28 | 120d | Not yet probed |
 | [NousResearch Hermes 4 (14B / 4.3-36B Neutral)](https://huggingface.co/NousResearch/Hermes-4-14B) | `model` | `fresh` | 2026-11-28 | 120d | 2026-01-09 |
 | [Inkling 2 Mini (26.4B Looped Transformer MoE)](https://huggingface.co/unsloth/Inkling-2-Mini-GGUF) | `model` | `fresh` | 2026-11-28 | 60d | 2026-11-23 |
-| [Laya 0.5 (Multimodal System-1 Decision Model)](https://github.com/NandhaKishorM/laya) | `model` | `fresh` | 2026-11-28 | 120d | `v0.5.6` |
+| [Laya 0.5 (Multimodal System-1 Decision Model)](https://github.com/NandhaKishorM/laya) | `model` | `fresh` | 2026-11-28 | 120d | `v0.5.7` |
 | [Qwen3.8-27B Pi Specialist LoRA (~319 MB)](https://huggingface.co/harness-hub/Qwen3.8-27B-pi-adapted-GGUF) | `adapter` | `fresh` | 2026-11-28 | 120d | 2026-11-27 |
 | [Qwen3.8-27B Rank-96 Super-Adapter (HF Harness Hub)](https://huggingface.co/harness-hub/Qwen3.8-27B-super-adapter) | `adapter` | `fresh` | 2026-11-28 | 120d | 2026-11-27 |
 | [Qwen3.8-27B 26MB Uncensored LoRA (Rank-3)](https://huggingface.co/Securelayer7/Qwen3.8-27B-Uncensored-Abliterated) | `adapter` | `fresh` | 2026-11-28 | 60d | 2026-08-21 |

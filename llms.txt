@@ -1,5 +1,5 @@
 # AI Swiss Knife — Freshness-Gated Agent Router (v6.0.0)
-> Verified: 2026-11-28 | Active entries: 68 | Stale/degraded auto-excluded: 0
+> Verified: 2026-11-30 | Active entries: 68 | Stale/degraded auto-excluded: 0
 > Monitor-only frontier entries (research/watch-list.md) are intentionally excluded.
 
 ## Compute Worlds (`swissknife query --world <id>`)
