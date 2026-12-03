@@ -1,4 +1,4 @@
-# AI Swiss Knife — Full Machine Index (2026-11-30)
+# AI Swiss Knife — Full Machine Index (2026-12-03)
 
 - [ELIGIBLE] [official-docs] google-ai-studio (gateway/operational) | Google AI Studio (Gemini 4 Hydrogen & 3.8 Flash) | url:https://aistudio.google.com/ | verified:2026-11-28 | limits: Free Tier prompts are used to improve products outside EU/UK/CH; never paste secrets or proprietary source code. ; Search Grounding, Maps Grounding, Batch API, and explicit context caching are paid-tier only on Gemini 4 Hydrogen. ; Passing thinking_level=minimal or out-of-range temperature/top_p/top_k returns HTTP 400 on gemini-4-hydrogen.
 - [ELIGIBLE] [official-docs] zhipu-bigmodel (gateway/operational) | Z.ai BigModel (GLM-4.7-Flash) | url:https://open.bigmodel.cn/ | verified:2026-11-28 | limits: Only glm-4.7-flash is permanently free; newer GLM-5.x endpoints are billed and fail on $0 accounts.

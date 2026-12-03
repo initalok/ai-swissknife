@@ -2,7 +2,7 @@
 
 # System Status & Upstream Momentum Ledger
 
-Snapshot date: **2026-11-30** · Tracked entries: **68** (68 eligible for `llms.txt`) · Workflow slots: **13** · Active decisions: **10**.
+Snapshot date: **2026-12-03** · Tracked entries: **68** (68 eligible for `llms.txt`) · Workflow slots: **13** · Active decisions: **10**.
 
 This ledger is maintained automatically by the rolling link and upstream release verifier. Healthy handbook pages stay quiet; release updates, stale links, and flagged decisions collect here.
 
@@ -88,11 +88,11 @@ This ledger is maintained automatically by the rolling link and upstream release
 | [NVIDIA Nemotron 3.5 Super VL (120B-A12B Mamba-2 Hybrid)](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16) | `model` | `fresh` | 2026-11-28 | 60d | 2026-10-22 |
 | [DeepSeek-V4.1-Flash-1017 (552B · 4x KV Compression)](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017) | `model` | `fresh` | 2026-11-28 | 60d | 2026-11-10 |
 | [Mistral Large 4 (1T-A52B + Embedded DSpark Drafter)](https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B) | `model` | `fresh` | 2026-11-28 | 60d | 2026-11-24 |
-| [Moonshot Kimi-K3 (2.8T-A104B · First Open 3T-Class)](https://huggingface.co/moonshotai/Kimi-K3) | `model` | `fresh` | 2026-11-28 | 60d | 2026-11-24 |
+| [Moonshot Kimi-K3 (2.8T-A104B · First Open 3T-Class)](https://huggingface.co/moonshotai/Kimi-K3) | `model` | `fresh` | 2026-11-28 | 60d | 2026-12-01 |
 | [DeepSeek-OCR-2 (3B Visual Causal Flow)](https://huggingface.co/deepseek-ai/DeepSeek-OCR-2) | `model` | `fresh` | 2026-11-28 | 120d | 2026-02-03 |
 | [Fish Audio Drama 3 (35B-A3B Multi-Speaker TTS)](https://huggingface.co/fishaudio/drama-3) | `model` | `fresh` | 2026-11-28 | 60d | 2026-10-29 |
 | [Lightricks LTX-2.5 (22B Distilled Video + Synchronized Audio)](https://huggingface.co/Lightricks/LTX-2.5) | `model` | `fresh` | 2026-11-28 | 60d | 2026-11-26 |
-| [Hugging Face safeagents Proxy](https://github.com/huggingface/safeagents) | `tool` | `fresh` | 2026-11-28 | 60d | 2026-11-27 |
+| [Hugging Face safeagents Proxy](https://github.com/huggingface/safeagents) | `tool` | `fresh` | 2026-11-28 | 60d | 2026-12-03 |
 | [earendil-works/gondolin (libkrun Micro-VM + Secret Proxy)](https://github.com/earendil-works/gondolin) | `tool` | `fresh` | 2026-11-28 | 21d | 2026-11-27 |
 | [nolabs-ai/nono v0.82 (macOS Seatbelt & Linux Landlock Sandbox)](https://github.com/nolabs-ai/nono) | `tool` | `fresh` | 2026-11-28 | 60d | `v0.82.0` |
 
@@ -101,14 +101,14 @@ This ledger is maintained automatically by the rolling link and upstream release
 | Resource | Scope | Status | Verified | Upstream Activity |
 | :--- | :--- | :--- | :--- | :--- |
 | [LaurieWired GhidraMCP](https://github.com/LaurieWired/GhidraMCP) | `specialist:reverse-engineering` | `fresh` | 2026-11-28 | 2026-10-10 |
-| [LLNL OGhidra](https://github.com/LLNL/OGhidra) | `specialist:reverse-engineering` | `fresh` | 2026-11-28 | 2026-11-23 |
-| [zhuyansen/awesome-ai-reverse-engineering](https://github.com/zhuyansen/awesome-ai-reverse-engineering) | `specialist:reverse-engineering:upstream` | `fresh` | 2026-11-28 | 2026-11-27 |
+| [LLNL OGhidra](https://github.com/LLNL/OGhidra) | `specialist:reverse-engineering` | `fresh` | 2026-11-28 | 2026-12-02 |
+| [zhuyansen/awesome-ai-reverse-engineering](https://github.com/zhuyansen/awesome-ai-reverse-engineering) | `specialist:reverse-engineering:upstream` | `fresh` | 2026-11-28 | 2026-12-02 |
 | [CoplayDev Unity MCP](https://github.com/CoplayDev/unity-mcp) | `specialist:game-dev-3d` | `fresh` | 2026-11-28 | 2026-11-17 |
-| [ahujasid Blender MCP](https://github.com/ahujasid/blender-mcp) | `specialist:game-dev-3d` | `fresh` | 2026-11-28 | 2026-11-26 |
+| [ahujasid Blender MCP](https://github.com/ahujasid/blender-mcp) | `specialist:game-dev-3d` | `fresh` | 2026-11-28 | 2026-12-03 |
 | [Microsoft TRELLIS v1 (MIT 16GB 3D)](https://github.com/microsoft/TRELLIS) | `specialist:game-dev-3d:upstream` | `fresh` | 2026-11-28 | 2026-10-27 |
-| [Postiz](https://github.com/gitroomhq/postiz-app) | `specialist:growth-and-social` | `fresh` | 2026-11-28 | 2026-11-27 |
+| [Postiz](https://github.com/gitroomhq/postiz-app) | `specialist:growth-and-social` | `fresh` | 2026-11-28 | 2026-12-03 |
 | [blader/humanizer](https://github.com/blader/humanizer) | `specialist:growth-and-social` | `fresh` | 2026-11-28 | 2026-11-19 |
-| [ericosiu/ai-marketing-skills](https://github.com/ericosiu/ai-marketing-skills) | `specialist:growth-and-social:upstream` | `fresh` | 2026-11-28 | 2026-11-26 |
+| [ericosiu/ai-marketing-skills](https://github.com/ericosiu/ai-marketing-skills) | `specialist:growth-and-social:upstream` | `fresh` | 2026-11-28 | 2026-12-01 |
 | [NousResearch Hermes 4 (Neutral Alignment)](https://huggingface.co/NousResearch/Hermes-4-14B) | `specialist:unfiltered-sovereign` | `fresh` | 2026-11-28 | 2026-01-09 |
 | [Securelayer7 Qwen3.8-27B 26MB Uncensored LoRA](https://huggingface.co/Securelayer7/Qwen3.8-27B-Uncensored-Abliterated) | `specialist:unfiltered-sovereign` | `fresh` | 2026-11-28 | 2026-08-21 |
 | [huihui-ai/Huihui-Qwen3.8-27B-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated) | `specialist:unfiltered-sovereign:upstream` | `fresh` | 2026-11-28 | 2026-08-24 |

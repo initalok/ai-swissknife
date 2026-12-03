@@ -8,7 +8,7 @@ order: 6
 [Home](../README.md) / Guides / Specialist Domains
 
 <!-- swissknife:begin status-banner -->
-*Last verified: 2026-11-30 · All tracked links healthy · 1 upstream release(s) queued ([System Status](../STATUS.md)) · [For AI Agents (`llms.txt`)](../llms.txt)*
+*Last verified: 2026-12-03 · All tracked links healthy · 1 upstream release(s) queued ([System Status](../STATUS.md)) · [For AI Agents (`llms.txt`)](../llms.txt)*
 <!-- swissknife:end -->
 
 # Specialist Domains
@@ -37,7 +37,7 @@ Pair persistent agents with an open-source multi-network approval calendar and c
 - **Direct starting tools (max 2):**
   - **[Postiz](https://github.com/gitroomhq/postiz-app)** — Self-hostable scheduler for 30+ social networks with REST API, agent CLI, and visual human approval queue.
   - **[blader/humanizer](https://github.com/blader/humanizer)** — Skill that strips repetitive AI phrasing from drafts before human review.
-- **Monitored upstream directory:** **[ericosiu/ai-marketing-skills](https://github.com/ericosiu/ai-marketing-skills)** *(upstream updated 2026-11-26)*
+- **Monitored upstream directory:** **[ericosiu/ai-marketing-skills](https://github.com/ericosiu/ai-marketing-skills)** *(upstream updated 2026-12-01)*
 - **Guardrail:** Always route agent drafts through Postiz's human approval calendar; audit outbound skills for CAN-SPAM and GDPR compliance.
 
 ### Reverse Engineering & Binary Triage
@@ -50,7 +50,7 @@ Run air-gapped local coding models wired to decompiler MCPs for rapid static ren
 - **Direct starting tools (max 2):**
   - **[LaurieWired GhidraMCP](https://github.com/LaurieWired/GhidraMCP)** — Interactive Ghidra MCP bridge for function renaming, xref mapping, and triage.
   - **[LLNL OGhidra](https://github.com/LLNL/OGhidra)** — Adaptive Ghidra analysis loop with automated MITRE ATT&CK pattern alerts.
-- **Monitored upstream directory:** **[zhuyansen/awesome-ai-reverse-engineering](https://github.com/zhuyansen/awesome-ai-reverse-engineering)** *(upstream updated 2026-11-27)*
+- **Monitored upstream directory:** **[zhuyansen/awesome-ai-reverse-engineering](https://github.com/zhuyansen/awesome-ai-reverse-engineering)** *(upstream updated 2026-12-02)*
 - **Guardrail:** Disable all outbound cloud API endpoints before analyzing proprietary or sensitive binaries.
 - **Guardrail:** Strictly audit binaries or APKs you own or have explicit legal authorization to analyze.
 

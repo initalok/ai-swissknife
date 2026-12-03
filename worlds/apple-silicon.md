@@ -9,7 +9,7 @@ order: 2
 [Home](../README.md) / Compute Worlds / Apple Silicon Mac
 
 <!-- swissknife:begin status-banner -->
-*Last verified: 2026-11-30 · All tracked links healthy · 1 upstream release(s) queued ([System Status](../STATUS.md)) · [For AI Agents (`llms.txt`)](../llms.txt)*
+*Last verified: 2026-12-03 · All tracked links healthy · 1 upstream release(s) queued ([System Status](../STATUS.md)) · [For AI Agents (`llms.txt`)](../llms.txt)*
 <!-- swissknife:end -->
 
 # Apple Silicon Mac (16GB M4 Mac mini 24/7 Server)
