@@ -9,7 +9,7 @@ order: 4
 [Home](../README.md) / Compute Worlds / Mobile as Human Communicator (HITL)
 
 <!-- swissknife:begin status-banner -->
-*Last verified: 2026-12-03 · All tracked links healthy · 1 upstream release(s) queued ([System Status](../STATUS.md)) · [For AI Agents (`llms.txt`)](../llms.txt)*
+*Last verified: 2026-12-07 · All tracked links healthy · 1 upstream release(s) queued ([System Status](../STATUS.md)) · [For AI Agents (`llms.txt`)](../llms.txt)*
 <!-- swissknife:end -->
 
 # Mobile as Human Communicator (HITL)

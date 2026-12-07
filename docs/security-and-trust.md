@@ -8,7 +8,7 @@ order: 5
 [Home](../README.md) / Orientation / Security & Trust Boundaries
 
 <!-- swissknife:begin status-banner -->
-*Last verified: 2026-12-03 · All tracked links healthy · 1 upstream release(s) queued ([System Status](../STATUS.md)) · [For AI Agents (`llms.txt`)](../llms.txt)*
+*Last verified: 2026-12-07 · All tracked links healthy · 1 upstream release(s) queued ([System Status](../STATUS.md)) · [For AI Agents (`llms.txt`)](../llms.txt)*
 <!-- swissknife:end -->
 
 # Security & Trust Boundaries
