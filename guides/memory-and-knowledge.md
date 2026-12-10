@@ -8,7 +8,7 @@ order: 4
 [Home](../README.md) / Guides / Persistent Context, Memory & Knowledge Loops
 
 <!-- swissknife:begin status-banner -->
-*Last verified: 2026-12-07 · All tracked links healthy · 1 upstream release(s) queued ([System Status](../STATUS.md)) · [For AI Agents (`llms.txt`)](../llms.txt)*
+*Last verified: 2026-12-10 · All tracked links healthy · 7 upstream release(s) queued ([System Status](../STATUS.md)) · [For AI Agents (`llms.txt`)](../llms.txt)*
 <!-- swissknife:end -->
 
 # Persistent Context, Memory & Knowledge Loops

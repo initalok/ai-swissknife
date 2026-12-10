@@ -1,7 +1,55 @@
 {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-10",
   "deltas": {
     "release_updates": [
+      {
+        "id": "opencode",
+        "name": "OpenCode CLI & Desktop",
+        "reviewed_release": "v2.4.2",
+        "latest_release": "v2.5.1",
+        "breaking_signal": false,
+        "url": "https://github.com/anomalyco/opencode"
+      },
+      {
+        "id": "pi",
+        "name": "Pi Coding Agent (+ @earendil-works/pi-durable)",
+        "reviewed_release": "v1.7.0",
+        "latest_release": "v1.9.0",
+        "breaking_signal": false,
+        "url": "https://github.com/earendil-works/pi"
+      },
+      {
+        "id": "hermes-agent",
+        "name": "Hermes Agent",
+        "reviewed_release": "v0.23.5",
+        "latest_release": "v1.0.0",
+        "breaking_signal": true,
+        "url": "https://github.com/NousResearch/hermes-agent"
+      },
+      {
+        "id": "llama-cpp",
+        "name": "llama.cpp (Mainline GGUF Server & Router)",
+        "reviewed_release": "v1.1.0",
+        "latest_release": "v1.1.1",
+        "breaking_signal": true,
+        "url": "https://github.com/ggml-org/llama.cpp"
+      },
+      {
+        "id": "wangp",
+        "name": "WanGP v20.21 (One-Stop Low-VRAM Media Studio)",
+        "reviewed_release": "manager-v0.1.21",
+        "latest_release": "manager-v0.1.22",
+        "breaking_signal": false,
+        "url": "https://github.com/deepbeepmeep/WanGP"
+      },
+      {
+        "id": "comfyui",
+        "name": "ComfyUI (Comfy-Org Programmable Node Graph)",
+        "reviewed_release": "v0.46.0",
+        "latest_release": "v0.48.0",
+        "breaking_signal": false,
+        "url": "https://github.com/Comfy-Org/ComfyUI"
+      },
       {
         "id": "laya-05",
         "name": "Laya 0.5 (Multimodal System-1 Decision Model)",
@@ -11,7 +59,21 @@
         "url": "https://github.com/NandhaKishorM/laya"
       }
     ],
-    "decision_reviews": [],
+    "decision_reviews": [
+      {
+        "decision_id": "adr-why-llama-cpp-and-mlx",
+        "title": "Use llama.cpp (NVIDIA/Cross-Platform) & MLX (Apple Silicon) Over Ollama Defaults",
+        "reversal_trigger": "Ollama defaults to agent-safe context sizes (>=32K) and resolves /v1 tool-calling stability, or a unified engine surpasses both llama.cpp and MLX.",
+        "triggers": [
+          {
+            "anchor_id": "llama-cpp",
+            "status": "fresh",
+            "release_delta": true,
+            "breaking_signal": true
+          }
+        ]
+      }
+    ],
     "reverify_upstream": [],
     "stale": [],
     "aging": [],

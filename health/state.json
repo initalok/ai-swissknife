@@ -11,29 +11,29 @@
   "entry:comfy-mcp": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-28T10:41:19Z",
+    "last_checked": "2026-12-10T07:38:58Z",
     "latest_release_tag": "v0.11.0",
     "release_breaking_signal": false,
     "upstream_archived": false,
-    "upstream_pushed_at": "2026-11-26T17:42:56Z"
+    "upstream_pushed_at": "2026-12-09T00:59:09Z"
   },
   "entry:comfyui": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-28T10:41:19Z",
-    "latest_release_tag": "v0.46.0",
+    "last_checked": "2026-12-10T07:38:58Z",
+    "latest_release_tag": "v0.48.0",
     "release_breaking_signal": false,
     "upstream_archived": false,
-    "upstream_pushed_at": "2026-11-28T09:31:57Z"
+    "upstream_pushed_at": "2026-12-10T05:39:08Z"
   },
   "entry:comfyui-mcp": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-28T10:41:19Z",
+    "last_checked": "2026-12-10T07:38:58Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
-    "upstream_pushed_at": "2026-11-23T09:28:56Z"
+    "upstream_pushed_at": "2026-12-10T05:12:56Z"
   },
   "entry:context7": {
     "consecutive_fails": 0,
@@ -128,7 +128,7 @@
   "entry:google-antigravity": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-28T10:12:26Z",
+    "last_checked": "2026-12-10T07:38:58Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
@@ -155,11 +155,11 @@
   "entry:gpt-researcher": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-28T10:12:26Z",
+    "last_checked": "2026-12-10T07:38:58Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
-    "upstream_pushed_at": "2026-11-23T14:51:56Z"
+    "upstream_pushed_at": "2026-11-28T18:34:39Z"
   },
   "entry:groq-cloud": {
     "consecutive_fails": 0,
@@ -182,11 +182,11 @@
   "entry:hermes-agent": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-28T10:41:19Z",
-    "latest_release_tag": "v0.23.5",
-    "release_breaking_signal": false,
+    "last_checked": "2026-12-10T07:38:58Z",
+    "latest_release_tag": "v1.0.0",
+    "release_breaking_signal": true,
     "upstream_archived": false,
-    "upstream_pushed_at": "2026-11-28T10:32:15Z"
+    "upstream_pushed_at": "2026-12-10T07:36:49Z"
   },
   "entry:hf-in-harness-rl": {
     "collection_item_count": 11,
@@ -246,16 +246,16 @@
   "entry:llama-cpp": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-28T10:41:19Z",
-    "latest_release_tag": "v1.1.0",
-    "release_breaking_signal": false,
+    "last_checked": "2026-12-10T07:38:58Z",
+    "latest_release_tag": "v1.1.1",
+    "release_breaking_signal": true,
     "upstream_archived": false,
-    "upstream_pushed_at": "2026-11-28T10:09:29Z"
+    "upstream_pushed_at": "2026-12-10T06:14:29Z"
   },
   "entry:lm-link": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-28T10:12:26Z",
+    "last_checked": "2026-12-10T07:38:58Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
@@ -282,11 +282,11 @@
   "entry:mlx-lm": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-28T10:41:19Z",
+    "last_checked": "2026-12-10T07:38:58Z",
     "latest_release_tag": "v0.32.2",
     "release_breaking_signal": false,
     "upstream_archived": false,
-    "upstream_pushed_at": "2026-11-24T16:41:49Z"
+    "upstream_pushed_at": "2026-12-04T00:18:12Z"
   },
   "entry:mobile-build-mcp": {
     "consecutive_fails": 0,
@@ -327,11 +327,11 @@
   "entry:ntfy-push": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-28T10:12:26Z",
+    "last_checked": "2026-12-10T07:38:58Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
-    "upstream_pushed_at": "2026-11-27T19:54:06Z"
+    "upstream_pushed_at": "2026-12-08T21:42:07Z"
   },
   "entry:nvidia-nim": {
     "consecutive_fails": 0,
@@ -372,20 +372,20 @@
   "entry:opencode": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-28T10:12:26Z",
-    "latest_release_tag": "v2.4.2",
-    "release_breaking_signal": true,
+    "last_checked": "2026-12-10T07:38:58Z",
+    "latest_release_tag": "v2.5.1",
+    "release_breaking_signal": false,
     "upstream_archived": false,
-    "upstream_pushed_at": "2026-11-28T10:03:26Z"
+    "upstream_pushed_at": "2026-12-10T07:37:34Z"
   },
   "entry:opencode-mobile": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-28T10:12:26Z",
+    "last_checked": "2026-12-10T07:38:58Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
-    "upstream_pushed_at": "2026-11-26T22:25:26Z"
+    "upstream_pushed_at": "2026-12-10T02:48:16Z"
   },
   "entry:openrouter-free": {
     "consecutive_fails": 0,
@@ -408,20 +408,20 @@
   "entry:pi": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-28T10:41:19Z",
-    "latest_release_tag": "v1.7.0",
-    "release_breaking_signal": true,
+    "last_checked": "2026-12-10T07:38:58Z",
+    "latest_release_tag": "v1.9.0",
+    "release_breaking_signal": false,
     "upstream_archived": false,
-    "upstream_pushed_at": "2026-11-28T01:32:07Z"
+    "upstream_pushed_at": "2026-12-10T06:48:28Z"
   },
   "entry:pi-durable-telegram": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-28T10:12:26Z",
+    "last_checked": "2026-12-10T07:38:58Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
-    "upstream_pushed_at": "2026-11-25T08:37:09Z"
+    "upstream_pushed_at": "2026-12-10T05:28:11Z"
   },
   "entry:pi-mcp-adapter": {
     "consecutive_fails": 0,
@@ -435,7 +435,7 @@
   "entry:pi-mobile-android": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-28T10:12:26Z",
+    "last_checked": "2026-12-10T07:38:58Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
@@ -444,7 +444,7 @@
   "entry:pi-mobile-voice": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-28T10:12:26Z",
+    "last_checked": "2026-12-10T07:38:58Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
@@ -552,7 +552,7 @@
   "entry:rex": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-28T10:41:19Z",
+    "last_checked": "2026-12-10T07:38:58Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
@@ -570,7 +570,7 @@
   "entry:tailscale-serve": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-28T10:12:26Z",
+    "last_checked": "2026-12-10T07:38:58Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
@@ -579,11 +579,11 @@
   "entry:unsloth-runtime": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-28T10:41:19Z",
+    "last_checked": "2026-12-10T07:38:58Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
-    "upstream_pushed_at": "2026-11-28T10:39:36Z"
+    "upstream_pushed_at": "2026-12-10T07:38:16Z"
   },
   "entry:wan-2.2": {
     "consecutive_fails": 0,
@@ -597,11 +597,11 @@
   "entry:wangp": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-28T10:41:19Z",
-    "latest_release_tag": "manager-v0.1.21",
+    "last_checked": "2026-12-10T07:38:58Z",
+    "latest_release_tag": "manager-v0.1.22",
     "release_breaking_signal": false,
     "upstream_archived": false,
-    "upstream_pushed_at": "2026-11-26T23:08:11Z"
+    "upstream_pushed_at": "2026-12-07T21:57:13Z"
   },
   "entry:zhipu-bigmodel": {
     "consecutive_fails": 0,

@@ -2,7 +2,7 @@
 
 # System Status & Upstream Momentum Ledger
 
-Snapshot date: **2026-12-07** · Tracked entries: **68** (68 eligible for `llms.txt`) · Workflow slots: **13** · Active decisions: **10**.
+Snapshot date: **2026-12-10** · Tracked entries: **68** (68 eligible for `llms.txt`) · Workflow slots: **13** · Active decisions: **10**.
 
 This ledger is maintained automatically by the rolling link and upstream release verifier. Healthy handbook pages stay quiet; release updates, stale links, and flagged decisions collect here.
 
@@ -10,8 +10,8 @@ This ledger is maintained automatically by the rolling link and upstream release
 
 | Signal | Count | Meaning |
 | :--- | :---: | :--- |
-| Upstream release updates | 1 | Tracked anchor shipped a newer GitHub release than last reviewed. |
-| Decision records to review | 0 | An accepted ADR's anchor degraded, went stale, or had a breaking release. |
+| Upstream release updates | 7 | Tracked anchor shipped a newer GitHub release than last reviewed. |
+| Decision records to review | 1 | An accepted ADR's anchor degraded, went stale, or had a breaking release. |
 | Upstream dependency alerts | 0 | A base model or harness adapted by a LoRA has changed or degraded. |
 | Needs re-verification | 0 | Past review window; automatically omitted from `llms.txt`. |
 | Approaching review window | 0 | Past 75% of scheduled review interval; still active. |
@@ -21,7 +21,17 @@ This ledger is maintained automatically by the rolling link and upstream release
 
 | Anchor | Last Reviewed | Latest Upstream | Breaking Keyword? |
 | :--- | :--- | :--- | :---: |
+| [OpenCode CLI & Desktop](https://github.com/anomalyco/opencode) | `v2.4.2` | `v2.5.1` | No |
+| [Pi Coding Agent (+ @earendil-works/pi-durable)](https://github.com/earendil-works/pi) | `v1.7.0` | `v1.9.0` | No |
+| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | `v0.23.5` | `v1.0.0` | Yes |
+| [llama.cpp (Mainline GGUF Server & Router)](https://github.com/ggml-org/llama.cpp) | `v1.1.0` | `v1.1.1` | Yes |
+| [WanGP v20.21 (One-Stop Low-VRAM Media Studio)](https://github.com/deepbeepmeep/WanGP) | `manager-v0.1.21` | `manager-v0.1.22` | No |
+| [ComfyUI (Comfy-Org Programmable Node Graph)](https://github.com/Comfy-Org/ComfyUI) | `v0.46.0` | `v0.48.0` | No |
 | [Laya 0.5 (Multimodal System-1 Decision Model)](https://github.com/NandhaKishorM/laya) | `v0.5.6` | `v0.5.7` | No |
+
+## Decision Records Flagged for Review
+
+- **[Use llama.cpp (NVIDIA/Cross-Platform) & MLX (Apple Silicon) Over Ollama Defaults](docs/why-this-stack.md#adr-why-llama-cpp-and-mlx)** — Reversal trigger: *Ollama defaults to agent-safe context sizes (>=32K) and resolves /v1 tool-calling stability, or a unified engine surpasses both llama.cpp and MLX.*
 
 ## Core Registry Entries
 
@@ -37,26 +47,26 @@ This ledger is maintained automatically by the rolling link and upstream release
 | [Jina Reader (r.jina.ai / s.jina.ai)](https://jina.ai/reader/) | `tool` | `fresh` | 2026-11-28 | 120d | Not yet probed |
 | [Exa 3.0 Neural Search](https://exa.ai/) | `tool` | `fresh` | 2026-11-28 | 21d | Not yet probed |
 | [OpenAlex Academic Graph](https://docs.openalex.org/) | `tool` | `fresh` | 2026-11-28 | 120d | Not yet probed |
-| [GPT Researcher](https://github.com/assafelovic/gpt-researcher) | `tool` | `fresh` | 2026-11-28 | 60d | 2026-11-23 |
+| [GPT Researcher](https://github.com/assafelovic/gpt-researcher) | `tool` | `fresh` | 2026-11-28 | 60d | 2026-11-28 |
 | [Tailscale Serve (Loopback-to-Tailnet HTTPS Mesh)](https://tailscale.com/kb/1312/serve) | `fabric` | `fresh` | 2026-11-28 | 120d | Not yet probed |
 | [LM Link (Tailscale tsnet Zero-VPN GPU Sharing)](https://lmstudio.ai/docs/lmlink) | `fabric` | `fresh` | 2026-11-28 | 21d | Not yet probed |
 | [pi-mobile (Multi-Box Tailscale HTTPS & Voice Mode)](https://pi.dev/packages/pi-mobile) | `mobile` | `fresh` | 2026-11-28 | 21d | Not yet probed |
 | [ayagmar/pi-mobile (Native Android Compose Client)](https://github.com/ayagmar/pi-mobile) | `mobile` | `fresh` | 2026-11-28 | 60d | 2026-10-03 |
-| [smixs/pi-durable-telegram (Durable Async Telegram Bot)](https://github.com/smixs/pi-durable-telegram) | `mobile` | `fresh` | 2026-11-28 | 60d | 2026-11-25 |
-| [dzianisv/opencode-mobile (Android HITL Client)](https://github.com/dzianisv/opencode-mobile) | `mobile` | `fresh` | 2026-11-28 | 60d | 2026-11-26 |
-| [ntfy (One-Way HOOTL Awareness Pings)](https://github.com/binwiederhier/ntfy) | `mobile` | `fresh` | 2026-11-28 | 120d | 2026-11-27 |
+| [smixs/pi-durable-telegram (Durable Async Telegram Bot)](https://github.com/smixs/pi-durable-telegram) | `mobile` | `fresh` | 2026-11-28 | 60d | 2026-12-10 |
+| [dzianisv/opencode-mobile (Android HITL Client)](https://github.com/dzianisv/opencode-mobile) | `mobile` | `fresh` | 2026-11-28 | 60d | 2026-12-10 |
+| [ntfy (One-Way HOOTL Awareness Pings)](https://github.com/binwiederhier/ntfy) | `mobile` | `fresh` | 2026-11-28 | 120d | 2026-12-08 |
 | [Google Antigravity ($0 Individual Tier)](https://antigravity.google/) | `harness` | `fresh` | 2026-11-28 | 21d | Not yet probed |
-| [OpenCode CLI & Desktop](https://github.com/anomalyco/opencode) | `harness` | `fresh` | 2026-11-28 | 120d | `v2.4.2` |
-| [Pi Coding Agent (+ @earendil-works/pi-durable)](https://github.com/earendil-works/pi) | `harness` | `fresh` | 2026-11-28 | 120d | `v1.7.0` |
-| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | `harness` | `fresh` | 2026-11-28 | 60d | `v0.23.5` |
-| [llama.cpp (Mainline GGUF Server & Router)](https://github.com/ggml-org/llama.cpp) | `runtime` | `fresh` | 2026-11-28 | 120d | `v1.1.0` |
+| [OpenCode CLI & Desktop](https://github.com/anomalyco/opencode) | `harness` | `fresh` | 2026-11-28 | 120d | `v2.5.1` |
+| [Pi Coding Agent (+ @earendil-works/pi-durable)](https://github.com/earendil-works/pi) | `harness` | `fresh` | 2026-11-28 | 120d | `v1.9.0` |
+| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | `harness` | `fresh` | 2026-11-28 | 60d | `v1.0.0` |
+| [llama.cpp (Mainline GGUF Server & Router)](https://github.com/ggml-org/llama.cpp) | `runtime` | `fresh` | 2026-11-28 | 120d | `v1.1.1` |
 | [Apple MLX (mlx-lm)](https://github.com/ml-explore/mlx-lm) | `runtime` | `fresh` | 2026-11-28 | 120d | `v0.32.2` |
-| [Unsloth Runtime & Studio](https://github.com/unslothai/unsloth) | `runtime` | `fresh` | 2026-11-28 | 60d | 2026-11-28 |
+| [Unsloth Runtime & Studio](https://github.com/unslothai/unsloth) | `runtime` | `fresh` | 2026-11-28 | 60d | 2026-12-10 |
 | [Rex Terminal & Persistent Session Server (Superlogical)](https://www.superlogical.com/rex/docs/installation) | `tool` | `fresh` | 2026-11-28 | 21d | Not yet probed |
-| [WanGP v20.21 (One-Stop Low-VRAM Media Studio)](https://github.com/deepbeepmeep/WanGP) | `runtime` | `fresh` | 2026-11-28 | 21d | `manager-v0.1.21` |
-| [ComfyUI (Comfy-Org Programmable Node Graph)](https://github.com/Comfy-Org/ComfyUI) | `runtime` | `fresh` | 2026-11-28 | 60d | `v0.46.0` |
+| [WanGP v20.21 (One-Stop Low-VRAM Media Studio)](https://github.com/deepbeepmeep/WanGP) | `runtime` | `fresh` | 2026-11-28 | 21d | `manager-v0.1.22` |
+| [ComfyUI (Comfy-Org Programmable Node Graph)](https://github.com/Comfy-Org/ComfyUI) | `runtime` | `fresh` | 2026-11-28 | 60d | `v0.48.0` |
 | [Comfy-Org Official comfy-mcp (Local & Cloud)](https://github.com/Comfy-Org/comfy-mcp) | `mcp` | `fresh` | 2026-11-28 | 21d | `v0.11.0` |
-| [artokun/comfyui-mcp (Power-User Control Plane)](https://github.com/artokun/comfyui-mcp) | `mcp` | `fresh` | 2026-11-28 | 21d | 2026-11-23 |
+| [artokun/comfyui-mcp (Power-User Control Plane)](https://github.com/artokun/comfyui-mcp) | `mcp` | `fresh` | 2026-11-28 | 21d | 2026-12-10 |
 | [Wan 2.2 (5B & A14B Apache-2.0 Video)](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B) | `model` | `fresh` | 2026-11-28 | 120d | 2025-08-07 |
 | [Qwen-Image-2.1 (7B DiT Native RGBA)](https://huggingface.co/Qwen/Qwen-Image-2.1) | `model` | `fresh` | 2026-11-28 | 120d | 2026-09-30 |
 | [HeyGen Hyperframes](https://github.com/heygen-com/hyperframes) | `tool` | `fresh` | 2026-11-28 | 60d | 2026-11-28 |

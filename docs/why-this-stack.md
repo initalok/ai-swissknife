@@ -8,7 +8,7 @@ order: 4
 [Home](../README.md) / Orientation / Why This Stack
 
 <!-- swissknife:begin status-banner -->
-*Last verified: 2026-12-07 · All tracked links healthy · 1 upstream release(s) queued ([System Status](../STATUS.md)) · [For AI Agents (`llms.txt`)](../llms.txt)*
+*Last verified: 2026-12-10 · All tracked links healthy · 7 upstream release(s) queued ([System Status](../STATUS.md)) · [For AI Agents (`llms.txt`)](../llms.txt)*
 <!-- swissknife:end -->
 
 # Why This Stack (Decision Records)
@@ -45,7 +45,7 @@ Every decision below states **serious alternatives evaluated**, **valid situatio
 - *Recorded 2026-11-28*
 
 <a id="adr-why-llama-cpp-and-mlx"></a>
-### Use llama.cpp (NVIDIA/Cross-Platform) & MLX (Apple Silicon) Over Ollama Defaults (`Accepted`)
+### Use llama.cpp (NVIDIA/Cross-Platform) & MLX (Apple Silicon) Over Ollama Defaults (`Accepted`) *(review flagged — see Status)*
 
 - **The job:** Serve local GGUF and unified-memory checkpoints with explicit context lengths, hybrid MoE control, and runtime LoRA loading.
 - **Current anchor:** [llama.cpp (Mainline GGUF Server & Router)](https://github.com/ggml-org/llama.cpp), [Apple MLX (mlx-lm)](https://github.com/ml-explore/mlx-lm)
