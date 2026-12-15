@@ -8,7 +8,7 @@ order: 6
 [Home](../README.md) / Guides / Specialist Domains
 
 <!-- swissknife:begin status-banner -->
-*Last verified: 2026-12-10 · All tracked links healthy · 7 upstream release(s) queued ([System Status](../STATUS.md)) · [For AI Agents (`llms.txt`)](../llms.txt)*
+*Last verified: 2026-12-15 · All tracked links healthy · 8 upstream release(s) queued ([System Status](../STATUS.md)) · [For AI Agents (`llms.txt`)](../llms.txt)*
 <!-- swissknife:end -->
 
 # Specialist Domains

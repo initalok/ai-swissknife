@@ -9,7 +9,7 @@ order: 1
 [Home](../README.md) / Orientation / Newcomer & Student Onboarding
 
 <!-- swissknife:begin status-banner -->
-*Last verified: 2026-12-10 · All tracked links healthy · 7 upstream release(s) queued ([System Status](../STATUS.md)) · [For AI Agents (`llms.txt`)](../llms.txt)*
+*Last verified: 2026-12-15 · All tracked links healthy · 8 upstream release(s) queued ([System Status](../STATUS.md)) · [For AI Agents (`llms.txt`)](../llms.txt)*
 <!-- swissknife:end -->
 
 # Newcomer & Student Onboarding
@@ -50,7 +50,7 @@ Before installing local models, match your actual machine so you do not hit an o
 Start in the browser with **Google AI Studio** to experiment with prompts, PDFs, images, and thinking levels, then install **Google Antigravity** ($0 Individual tier) for your first guided agentic coding session.
 
 <!-- swissknife:begin slot id=cloud-flagship -->
-**Active Anchor — [Google AI Studio (Gemini 4 Hydrogen & 3.8 Flash)](https://aistudio.google.com/)**
+**Active Anchor — [Google AI Studio (Gemini 4 Hydrogen & 3.8 Flash)](https://aistudio.google.com/)** *(approaching review: 17d / 21d)*
 
 Google's primary card-free developer API gateway serving Gemini 4 Hydrogen with a 1,048,576-token unified context window, multimodal inputs, and four thinking levels alongside Gemini Decision 1.
 
@@ -65,7 +65,7 @@ Google's primary card-free developer API gateway serving Gemini 4 Hydrogen with 
 <!-- swissknife:end -->
 
 <!-- swissknife:begin slot id=newcomer-cloud-ide -->
-**Active Anchor — [Google Antigravity ($0 Individual Tier)](https://antigravity.google/)**
+**Active Anchor — [Google Antigravity ($0 Individual Tier)](https://antigravity.google/)** *(approaching review: 17d / 21d)*
 
 Zero-install agentic coding suite spanning native desktop App, IDE extensions, and agy CLI with unlimited Tab/Command completions and weekly free agent quota.
 
@@ -186,7 +186,7 @@ Built-in upstream check: `opencode debug config && opencode models local`
 Most beginners burn out on local media by juggling four conflicting Python installs. Start with **one guided app** on NVIDIA GPUs (`WanGP`, starting at 6 GB VRAM), or run instant browser speech synthesis (`Phonon 31M`) with zero GPU setup.
 
 <!-- swissknife:begin slot id=turnkey-media -->
-**Active Anchor — [WanGP v20.21 (One-Stop Low-VRAM Media Studio)](https://github.com/deepbeepmeep/WanGP)**
+**Active Anchor — [WanGP v20.21 (One-Stop Low-VRAM Media Studio)](https://github.com/deepbeepmeep/WanGP)** *(approaching review: 17d / 21d)*
 
 Guided-installer local studio covering Video (Wan 2.2, H3), Images (Qwen-Image-2.1, FLUX.2), Music, Speech, and 3D inside one browser UI starting at 6 GB VRAM, plus native MCP.
 

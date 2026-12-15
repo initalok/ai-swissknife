@@ -38,11 +38,11 @@
   "entry:context7": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-28T10:41:19Z",
+    "last_checked": "2026-12-15T00:30:13Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
-    "upstream_pushed_at": "2026-11-28T07:44:45Z"
+    "upstream_pushed_at": "2026-12-14T17:41:59Z"
   },
   "entry:deepseek-ocr-2": {
     "consecutive_fails": 0,
@@ -101,7 +101,7 @@
   "entry:gemma-4": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-30T07:16:39Z",
+    "last_checked": "2026-12-15T00:30:13Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
@@ -173,7 +173,7 @@
   "entry:hermes-4": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-30T07:16:39Z",
+    "last_checked": "2026-12-15T00:30:13Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
@@ -201,16 +201,16 @@
   "entry:hyperframes": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-28T10:41:19Z",
+    "last_checked": "2026-12-15T00:30:13Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
-    "upstream_pushed_at": "2026-11-28T10:38:49Z"
+    "upstream_pushed_at": "2026-12-15T00:30:07Z"
   },
   "entry:inkling-2-mini": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-30T07:16:39Z",
+    "last_checked": "2026-12-15T00:30:13Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
@@ -237,11 +237,11 @@
   "entry:laya-05": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-30T07:16:39Z",
-    "latest_release_tag": "v0.5.7",
+    "last_checked": "2026-12-15T00:30:13Z",
+    "latest_release_tag": "v0.6.0",
     "release_breaking_signal": false,
     "upstream_archived": false,
-    "upstream_pushed_at": "2026-11-29T08:31:07Z"
+    "upstream_pushed_at": "2026-12-14T20:48:33Z"
   },
   "entry:llama-cpp": {
     "consecutive_fails": 0,
@@ -291,11 +291,11 @@
   "entry:mobile-build-mcp": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-28T10:41:19Z",
+    "last_checked": "2026-12-15T00:30:13Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
-    "upstream_pushed_at": "2026-11-19T03:33:58Z"
+    "upstream_pushed_at": "2026-12-12T03:39:18Z"
   },
   "entry:muse-glimmer-30b": {
     "consecutive_fails": 0,
@@ -345,20 +345,20 @@
   "entry:obra-superpowers": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-28T10:41:19Z",
+    "last_checked": "2026-12-15T00:30:13Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
-    "upstream_pushed_at": "2026-11-28T05:13:56Z"
+    "upstream_pushed_at": "2026-12-12T00:33:23Z"
   },
   "entry:obsidian-skills": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-28T10:41:19Z",
-    "latest_release_tag": "1.2.3",
+    "last_checked": "2026-12-15T00:30:13Z",
+    "latest_release_tag": "1.2.4",
     "release_breaking_signal": false,
     "upstream_archived": false,
-    "upstream_pushed_at": "2026-11-26T17:50:16Z"
+    "upstream_pushed_at": "2026-12-14T17:54:00Z"
   },
   "entry:openalex": {
     "consecutive_fails": 0,
@@ -399,7 +399,7 @@
   "entry:phonon-31m": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-28T10:41:19Z",
+    "last_checked": "2026-12-15T00:30:13Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
@@ -426,7 +426,7 @@
   "entry:pi-mcp-adapter": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-28T10:41:19Z",
+    "last_checked": "2026-12-15T00:30:13Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
@@ -453,7 +453,7 @@
   "entry:pi-obsidian-memory": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-30T07:16:39Z",
+    "last_checked": "2026-12-15T00:30:13Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
@@ -462,25 +462,25 @@
   "entry:playwright-mcp": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-28T10:41:19Z",
+    "last_checked": "2026-12-15T00:30:13Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
-    "upstream_pushed_at": "2026-11-27T22:43:57Z"
+    "upstream_pushed_at": "2026-12-14T10:34:50Z"
   },
   "entry:qmd-search": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-30T07:16:39Z",
+    "last_checked": "2026-12-15T00:30:13Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
-    "upstream_pushed_at": "2026-11-20T21:34:04Z"
+    "upstream_pushed_at": "2026-12-05T15:37:12Z"
   },
   "entry:qwen-image-2.1": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-28T10:41:19Z",
+    "last_checked": "2026-12-15T00:30:13Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
@@ -489,7 +489,7 @@
   "entry:qwen3-coder-next": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-30T07:16:39Z",
+    "last_checked": "2026-12-15T00:30:13Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
@@ -507,7 +507,7 @@
   "entry:qwen3.8-27b": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-30T07:16:39Z",
+    "last_checked": "2026-12-15T00:30:13Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
@@ -534,7 +534,7 @@
   "entry:qwen38-pi-lora": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-30T07:16:39Z",
+    "last_checked": "2026-12-15T00:30:13Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
@@ -543,7 +543,7 @@
   "entry:qwen38-super-adapter": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-30T07:16:39Z",
+    "last_checked": "2026-12-15T00:30:13Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
@@ -588,7 +588,7 @@
   "entry:wan-2.2": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-28T10:41:19Z",
+    "last_checked": "2026-12-15T00:30:13Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,

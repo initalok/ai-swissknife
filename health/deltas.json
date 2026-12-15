@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-15",
   "deltas": {
     "release_updates": [
       {
@@ -51,10 +51,18 @@
         "url": "https://github.com/Comfy-Org/ComfyUI"
       },
       {
+        "id": "obsidian-skills",
+        "name": "Obsidian Official Agent Skills (1.2.3 + defuddle + obsidian-headless)",
+        "reviewed_release": "1.2.3",
+        "latest_release": "1.2.4",
+        "breaking_signal": false,
+        "url": "https://github.com/obsidianmd/obsidian-skills"
+      },
+      {
         "id": "laya-05",
         "name": "Laya 0.5 (Multimodal System-1 Decision Model)",
         "reviewed_release": "v0.5.6",
-        "latest_release": "v0.5.7",
+        "latest_release": "v0.6.0",
         "breaking_signal": false,
         "url": "https://github.com/NandhaKishorM/laya"
       }
@@ -76,7 +84,104 @@
     ],
     "reverify_upstream": [],
     "stale": [],
-    "aging": [],
+    "aging": [
+      {
+        "id": "google-ai-studio",
+        "kind": "gateway",
+        "age_days": 17,
+        "ttl_days": 21
+      },
+      {
+        "id": "zhipu-bigmodel",
+        "kind": "gateway",
+        "age_days": 17,
+        "ttl_days": 21
+      },
+      {
+        "id": "nvidia-nim",
+        "kind": "gateway",
+        "age_days": 17,
+        "ttl_days": 21
+      },
+      {
+        "id": "openrouter-free",
+        "kind": "gateway",
+        "age_days": 17,
+        "ttl_days": 21
+      },
+      {
+        "id": "groq-cloud",
+        "kind": "gateway",
+        "age_days": 17,
+        "ttl_days": 21
+      },
+      {
+        "id": "cloudflare-workers-ai",
+        "kind": "gateway",
+        "age_days": 17,
+        "ttl_days": 21
+      },
+      {
+        "id": "exa-search",
+        "kind": "tool",
+        "age_days": 17,
+        "ttl_days": 21
+      },
+      {
+        "id": "lm-link",
+        "kind": "fabric",
+        "age_days": 17,
+        "ttl_days": 21
+      },
+      {
+        "id": "pi-mobile-voice",
+        "kind": "mobile",
+        "age_days": 17,
+        "ttl_days": 21
+      },
+      {
+        "id": "google-antigravity",
+        "kind": "harness",
+        "age_days": 17,
+        "ttl_days": 21
+      },
+      {
+        "id": "rex",
+        "kind": "tool",
+        "age_days": 17,
+        "ttl_days": 21
+      },
+      {
+        "id": "wangp",
+        "kind": "runtime",
+        "age_days": 17,
+        "ttl_days": 21
+      },
+      {
+        "id": "comfy-mcp",
+        "kind": "mcp",
+        "age_days": 17,
+        "ttl_days": 21
+      },
+      {
+        "id": "comfyui-mcp",
+        "kind": "mcp",
+        "age_days": 17,
+        "ttl_days": 21
+      },
+      {
+        "id": "pi-obsidian-memory",
+        "kind": "memory",
+        "age_days": 17,
+        "ttl_days": 21
+      },
+      {
+        "id": "gondolin",
+        "kind": "tool",
+        "age_days": 17,
+        "ttl_days": 21
+      }
+    ],
     "degraded": [],
     "retirement_candidates": []
   }

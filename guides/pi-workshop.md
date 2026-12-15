@@ -9,7 +9,7 @@ order: 1
 [Home](../README.md) / Guides / Pi Ricing Workshop
 
 <!-- swissknife:begin status-banner -->
-*Last verified: 2026-12-10 · All tracked links healthy · 7 upstream release(s) queued ([System Status](../STATUS.md)) · [For AI Agents (`llms.txt`)](../llms.txt)*
+*Last verified: 2026-12-15 · All tracked links healthy · 8 upstream release(s) queued ([System Status](../STATUS.md)) · [For AI Agents (`llms.txt`)](../llms.txt)*
 <!-- swissknife:end -->
 
 # Pi Ricing Workshop (Optional 6-Rung Ladder)
@@ -120,7 +120,7 @@ Full breakdown in [Mobile as Human Communicator](../worlds/mobile-hitl.md).
 Attach ComfyUI's official MCP server (`Comfy-Org/comfy-mcp`) or the power-user `artokun/comfyui-mcp` control plane so `Pi` can inspect models, wire node graphs, preview thumbnails, and debug broken workflows locally or over Tailscale.
 
 <!-- swissknife:begin slot id=agent-media-mcp -->
-**Active Anchor — [Comfy-Org Official comfy-mcp (Local & Cloud)](https://github.com/Comfy-Org/comfy-mcp)**
+**Active Anchor — [Comfy-Org Official comfy-mcp (Local & Cloud)](https://github.com/Comfy-Org/comfy-mcp)** *(approaching review: 17d / 21d)*
 
 First-party open-source local MCP server (pip install comfy-mcp, zero account) and hosted Comfy Cloud MCP supporting remote Tailscale GPU hosts via COMFYUI_URL with inline media previews.
 
