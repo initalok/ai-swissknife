@@ -2,7 +2,7 @@
 
 # System Status & Upstream Momentum Ledger
 
-Snapshot date: **2026-12-15** · Tracked entries: **68** (68 eligible for `llms.txt`) · Workflow slots: **13** · Active decisions: **10**.
+Snapshot date: **2026-12-17** · Tracked entries: **68** (68 eligible for `llms.txt`) · Workflow slots: **13** · Active decisions: **10**.
 
 This ledger is maintained automatically by the rolling link and upstream release verifier. Healthy handbook pages stay quiet; release updates, stale links, and flagged decisions collect here.
 
@@ -10,7 +10,7 @@ This ledger is maintained automatically by the rolling link and upstream release
 
 | Signal | Count | Meaning |
 | :--- | :---: | :--- |
-| Upstream release updates | 8 | Tracked anchor shipped a newer GitHub release than last reviewed. |
+| Upstream release updates | 9 | Tracked anchor shipped a newer GitHub release than last reviewed. |
 | Decision records to review | 1 | An accepted ADR's anchor degraded, went stale, or had a breaking release. |
 | Upstream dependency alerts | 0 | A base model or harness adapted by a LoRA has changed or degraded. |
 | Needs re-verification | 0 | Past review window; automatically omitted from `llms.txt`. |
@@ -29,6 +29,7 @@ This ledger is maintained automatically by the rolling link and upstream release
 | [ComfyUI (Comfy-Org Programmable Node Graph)](https://github.com/Comfy-Org/ComfyUI) | `v0.46.0` | `v0.48.0` | No |
 | [Obsidian Official Agent Skills (1.2.3 + defuddle + obsidian-headless)](https://github.com/obsidianmd/obsidian-skills) | `1.2.3` | `1.2.4` | No |
 | [Laya 0.5 (Multimodal System-1 Decision Model)](https://github.com/NandhaKishorM/laya) | `v0.5.6` | `v0.6.0` | No |
+| [nolabs-ai/nono v0.82 (macOS Seatbelt & Linux Landlock Sandbox)](https://github.com/nolabs-ai/nono) | `v0.82.0` | `v0.84.0` | No |
 
 ## Decision Records Flagged for Review
 
@@ -92,7 +93,7 @@ This ledger is maintained automatically by the rolling link and upstream release
 | [In-Harness RL Recipe & HF Collection (OpenEnv + Harbor + TRL AsyncGRPO)](https://huggingface.co/collections/harness-hub/qwen38-27b-harness-adapters) | `tool` | `fresh` | 2026-11-28 | 60d | `items:11` |
 | [Qwen3.5-9B (Multimodal Hybrid DeltaNet)](https://huggingface.co/Qwen/Qwen3.5-9B) | `model` | `fresh` | 2026-11-28 | 120d | 2026-03-02 |
 | [OpenAI gpt-oss-20b (Native MXFP4 MoE)](https://huggingface.co/openai/gpt-oss-20b) | `model` | `fresh` | 2026-11-28 | 120d | 2025-08-26 |
-| [Meta Muse Glimmer 30B (+ DFlash 16-Token Drafter)](https://huggingface.co/meta-models/Muse-Glimmer-30B) | `model` | `fresh` | 2026-11-28 | 60d | 2026-11-18 |
+| [Meta Muse Glimmer 30B (+ DFlash 16-Token Drafter)](https://huggingface.co/meta-models/Muse-Glimmer-30B) | `model` | `fresh` | 2026-11-28 | 60d | 2026-12-16 |
 | [Google DiffusionGemma 26B-A4B (Block-Diffusion LLM)](https://huggingface.co/google/diffusiongemma-26B-A4B-it) | `model` | `fresh` | 2026-11-28 | 60d | 2026-11-16 |
 | [Qwen3.8-Flash-Next (180B / 6B Active + 51B N-Gram)](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) | `model` | `fresh` | 2026-11-28 | 60d | 2026-11-07 |
 | [OpenAI gpt-oss-120b (Single-80GB MXFP4 Reasoning)](https://huggingface.co/openai/gpt-oss-120b) | `model` | `fresh` | 2026-11-28 | 120d | 2025-08-26 |
@@ -103,16 +104,16 @@ This ledger is maintained automatically by the rolling link and upstream release
 | [DeepSeek-OCR-2 (3B Visual Causal Flow)](https://huggingface.co/deepseek-ai/DeepSeek-OCR-2) | `model` | `fresh` | 2026-11-28 | 120d | 2026-02-03 |
 | [Fish Audio Drama 3 (35B-A3B Multi-Speaker TTS)](https://huggingface.co/fishaudio/drama-3) | `model` | `fresh` | 2026-11-28 | 60d | 2026-10-29 |
 | [Lightricks LTX-2.5 (22B Distilled Video + Synchronized Audio)](https://huggingface.co/Lightricks/LTX-2.5) | `model` | `fresh` | 2026-11-28 | 60d | 2026-11-26 |
-| [Hugging Face safeagents Proxy](https://github.com/huggingface/safeagents) | `tool` | `fresh` | 2026-11-28 | 60d | 2026-12-03 |
-| [earendil-works/gondolin (libkrun Micro-VM + Secret Proxy)](https://github.com/earendil-works/gondolin) | `tool` | `aging` | 2026-11-28 | 21d | 2026-11-27 |
-| [nolabs-ai/nono v0.82 (macOS Seatbelt & Linux Landlock Sandbox)](https://github.com/nolabs-ai/nono) | `tool` | `fresh` | 2026-11-28 | 60d | `v0.82.0` |
+| [Hugging Face safeagents Proxy](https://github.com/huggingface/safeagents) | `tool` | `fresh` | 2026-11-28 | 60d | 2026-12-09 |
+| [earendil-works/gondolin (libkrun Micro-VM + Secret Proxy)](https://github.com/earendil-works/gondolin) | `tool` | `aging` | 2026-11-28 | 21d | 2026-12-09 |
+| [nolabs-ai/nono v0.82 (macOS Seatbelt & Linux Landlock Sandbox)](https://github.com/nolabs-ai/nono) | `tool` | `fresh` | 2026-11-28 | 60d | `v0.84.0` |
 
 ## Specialist Tools & Upstream Directories
 
 | Resource | Scope | Status | Verified | Upstream Activity |
 | :--- | :--- | :--- | :--- | :--- |
 | [LaurieWired GhidraMCP](https://github.com/LaurieWired/GhidraMCP) | `specialist:reverse-engineering` | `fresh` | 2026-11-28 | 2026-10-10 |
-| [LLNL OGhidra](https://github.com/LLNL/OGhidra) | `specialist:reverse-engineering` | `fresh` | 2026-11-28 | 2026-12-02 |
+| [LLNL OGhidra](https://github.com/LLNL/OGhidra) | `specialist:reverse-engineering` | `fresh` | 2026-11-28 | 2026-12-14 |
 | [zhuyansen/awesome-ai-reverse-engineering](https://github.com/zhuyansen/awesome-ai-reverse-engineering) | `specialist:reverse-engineering:upstream` | `fresh` | 2026-11-28 | 2026-12-02 |
 | [CoplayDev Unity MCP](https://github.com/CoplayDev/unity-mcp) | `specialist:game-dev-3d` | `fresh` | 2026-11-28 | 2026-11-17 |
 | [ahujasid Blender MCP](https://github.com/ahujasid/blender-mcp) | `specialist:game-dev-3d` | `fresh` | 2026-11-28 | 2026-12-03 |

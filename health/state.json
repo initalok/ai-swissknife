@@ -47,7 +47,7 @@
   "entry:deepseek-ocr-2": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-12-03T08:11:56Z",
+    "last_checked": "2026-12-17T12:21:32Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
@@ -56,7 +56,7 @@
   "entry:deepseek-v4.1-flash-1017": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-30T07:16:39Z",
+    "last_checked": "2026-12-17T12:21:32Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
@@ -65,7 +65,7 @@
   "entry:diffusiongemma-26b": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-30T07:16:39Z",
+    "last_checked": "2026-12-17T12:21:32Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
@@ -92,7 +92,7 @@
   "entry:fish-drama-3": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-12-03T08:11:56Z",
+    "last_checked": "2026-12-17T12:21:32Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
@@ -110,11 +110,11 @@
   "entry:gondolin": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-12-03T08:11:56Z",
+    "last_checked": "2026-12-17T12:21:32Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
-    "upstream_pushed_at": "2026-11-27T13:15:58Z"
+    "upstream_pushed_at": "2026-12-09T09:42:40Z"
   },
   "entry:google-ai-studio": {
     "consecutive_fails": 0,
@@ -137,7 +137,7 @@
   "entry:gpt-oss-120b": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-30T07:16:39Z",
+    "last_checked": "2026-12-17T12:21:32Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
@@ -146,7 +146,7 @@
   "entry:gpt-oss-20b": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-30T07:16:39Z",
+    "last_checked": "2026-12-17T12:21:32Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
@@ -192,7 +192,7 @@
     "collection_item_count": 11,
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-30T07:16:39Z",
+    "last_checked": "2026-12-17T12:21:32Z",
     "latest_release_tag": "items:11",
     "release_breaking_signal": false,
     "upstream_archived": false,
@@ -228,7 +228,7 @@
   "entry:kimi-k3": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-12-03T08:11:56Z",
+    "last_checked": "2026-12-17T12:21:32Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
@@ -264,7 +264,7 @@
   "entry:ltx-2.5": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-12-03T08:11:56Z",
+    "last_checked": "2026-12-17T12:21:32Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
@@ -273,7 +273,7 @@
   "entry:mistral-large-4": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-12-03T08:11:56Z",
+    "last_checked": "2026-12-17T12:21:32Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
@@ -300,16 +300,16 @@
   "entry:muse-glimmer-30b": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-30T07:16:39Z",
+    "last_checked": "2026-12-17T12:21:32Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
-    "upstream_pushed_at": "2026-11-18T23:58:48.000Z"
+    "upstream_pushed_at": "2026-12-16T21:48:15.000Z"
   },
   "entry:nemotron-3.5-super-vl": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-30T07:16:39Z",
+    "last_checked": "2026-12-17T12:21:32Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
@@ -318,11 +318,11 @@
   "entry:nono": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-12-03T08:11:56Z",
-    "latest_release_tag": "v0.82.0",
+    "last_checked": "2026-12-17T12:21:32Z",
+    "latest_release_tag": "v0.84.0",
     "release_breaking_signal": false,
     "upstream_archived": false,
-    "upstream_pushed_at": "2026-12-02T14:09:00Z"
+    "upstream_pushed_at": "2026-12-16T13:35:37Z"
   },
   "entry:ntfy-push": {
     "consecutive_fails": 0,
@@ -498,7 +498,7 @@
   "entry:qwen3.5-9b": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-30T07:16:39Z",
+    "last_checked": "2026-12-17T12:21:32Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
@@ -516,7 +516,7 @@
   "entry:qwen3.8-flash-next": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-30T07:16:39Z",
+    "last_checked": "2026-12-17T12:21:32Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
@@ -525,7 +525,7 @@
   "entry:qwen38-abliterated-lora": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-11-30T07:16:39Z",
+    "last_checked": "2026-12-17T12:21:32Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
@@ -561,11 +561,11 @@
   "entry:safeagents": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-12-03T08:11:56Z",
+    "last_checked": "2026-12-17T12:21:32Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
-    "upstream_pushed_at": "2026-12-03T05:44:06Z"
+    "upstream_pushed_at": "2026-12-09T17:34:40Z"
   },
   "entry:tailscale-serve": {
     "consecutive_fails": 0,
@@ -669,7 +669,7 @@
   "specialist:reverse-engineering:ghidra-mcp": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-12-03T08:11:56Z",
+    "last_checked": "2026-12-17T12:21:32Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
@@ -678,11 +678,11 @@
   "specialist:reverse-engineering:oghidra": {
     "consecutive_fails": 0,
     "http_status": 200,
-    "last_checked": "2026-12-03T08:11:56Z",
+    "last_checked": "2026-12-17T12:21:32Z",
     "latest_release_tag": null,
     "release_breaking_signal": false,
     "upstream_archived": false,
-    "upstream_pushed_at": "2026-12-02T17:18:34Z"
+    "upstream_pushed_at": "2026-12-14T17:36:57Z"
   },
   "specialist:reverse-engineering:upstream": {
     "consecutive_fails": 0,

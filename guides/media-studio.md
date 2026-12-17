@@ -8,7 +8,7 @@ order: 3
 [Home](../README.md) / Guides / Local Media Studio
 
 <!-- swissknife:begin status-banner -->
-*Last verified: 2026-12-15 · All tracked links healthy · 8 upstream release(s) queued ([System Status](../STATUS.md)) · [For AI Agents (`llms.txt`)](../llms.txt)*
+*Last verified: 2026-12-17 · All tracked links healthy · 9 upstream release(s) queued ([System Status](../STATUS.md)) · [For AI Agents (`llms.txt`)](../llms.txt)*
 <!-- swissknife:end -->
 
 # Local Media Studio (`WanGP` & `ComfyUI`)
@@ -21,7 +21,7 @@ Instead of treating `WanGP` and `ComfyUI` as rivals, use each where its engineer
 ## Active Media Slots
 
 <!-- swissknife:begin slot id=turnkey-media -->
-**Active Anchor — [WanGP v20.21 (One-Stop Low-VRAM Media Studio)](https://github.com/deepbeepmeep/WanGP)** *(approaching review: 17d / 21d)*
+**Active Anchor — [WanGP v20.21 (One-Stop Low-VRAM Media Studio)](https://github.com/deepbeepmeep/WanGP)** *(approaching review: 19d / 21d)*
 
 Guided-installer local studio covering Video (Wan 2.2, H3), Images (Qwen-Image-2.1, FLUX.2), Music, Speech, and 3D inside one browser UI starting at 6 GB VRAM, plus native MCP.
 
@@ -35,7 +35,7 @@ Guided-installer local studio covering Video (Wan 2.2, H3), Images (Qwen-Image-2
 <!-- swissknife:end -->
 
 <!-- swissknife:begin slot id=agent-media-mcp -->
-**Active Anchor — [Comfy-Org Official comfy-mcp (Local & Cloud)](https://github.com/Comfy-Org/comfy-mcp)** *(approaching review: 17d / 21d)*
+**Active Anchor — [Comfy-Org Official comfy-mcp (Local & Cloud)](https://github.com/Comfy-Org/comfy-mcp)** *(approaching review: 19d / 21d)*
 
 First-party open-source local MCP server (pip install comfy-mcp, zero account) and hosted Comfy Cloud MCP supporting remote Tailscale GPU hosts via COMFYUI_URL with inline media previews.
 
@@ -64,10 +64,10 @@ Built-in upstream check: `comfy-mcp --help`
 <!-- swissknife:begin table tag=media -->
 | Entry | Best Used For | Key Specs | Evidence | Primary Limitation |
 | :--- | :--- | :--- | :--- | :--- |
-| [WanGP v20.21 (One-Stop Low-VRAM Media Studio)](https://github.com/deepbeepmeep/WanGP) *(approaching review: 17d / 21d)* | Default turnkey local media setup for newcomers and 6GB-16GB NVIDIA workstations (5.9-14.3 GiB video VRAM vs ComfyUI's 22.7-23.5 GiB). | 6-15 GB NVIDIA VRAM (MMGP v4 + Extreme Chunker) | Primary evaluation | Install WGPKernels 1.5.0 and SageGP 1.0.2 (PyTorch 2.10; Triton 3.6+ required for RTX 50-series adaptive Sage2/3). |
+| [WanGP v20.21 (One-Stop Low-VRAM Media Studio)](https://github.com/deepbeepmeep/WanGP) *(approaching review: 19d / 21d)* | Default turnkey local media setup for newcomers and 6GB-16GB NVIDIA workstations (5.9-14.3 GiB video VRAM vs ComfyUI's 22.7-23.5 GiB). | 6-15 GB NVIDIA VRAM (MMGP v4 + Extreme Chunker) | Primary evaluation | Install WGPKernels 1.5.0 and SageGP 1.0.2 (PyTorch 2.10; Triton 3.6+ required for RTX 50-series adaptive Sage2/3). |
 | [ComfyUI (Comfy-Org Programmable Node Graph)](https://github.com/Comfy-Org/ComfyUI) | Developers building reproducible multi-stage media graphs or driving local/remote GPU rendering from Pi. | 8-24 GB NVIDIA VRAM (use Comfy-Org INT8 or leejet/ComfyUI-GGUF on 16GB) | Official documentation | Official ComfyUI docs explicitly advise Mac users away from heavy local video on Apple MPS (FP8 crashes MPS); target a remote NVIDIA box or Comfy Cloud. |
-| [Comfy-Org Official comfy-mcp (Local & Cloud)](https://github.com/Comfy-Org/comfy-mcp) *(approaching review: 17d / 21d)* | Default agent-to-ComfyUI bridge for Pi, OpenCode, and Antigravity across local, Tailscale, or Comfy Cloud backends. | MIT | Official documentation | Local launch/restart requires comfy-cli >= 1.14.0 (>= 1.16.0 for job watching), and v0.11.0 skips local launch/restart whenever COMFYUI_URL is set for remote Tailscale hosts. |
-| [artokun/comfyui-mcp (Power-User Control Plane)](https://github.com/artokun/comfyui-mcp) *(approaching review: 17d / 21d)* | Power users wanting automated workflow debugging, Mermaid graph conversion, and active VRAM management on 16GB rigs. | MIT | Field observation | Community-maintained; verify compatibility alongside Comfy-Org's first-party comfy-mcp updates. |
+| [Comfy-Org Official comfy-mcp (Local & Cloud)](https://github.com/Comfy-Org/comfy-mcp) *(approaching review: 19d / 21d)* | Default agent-to-ComfyUI bridge for Pi, OpenCode, and Antigravity across local, Tailscale, or Comfy Cloud backends. | MIT | Official documentation | Local launch/restart requires comfy-cli >= 1.14.0 (>= 1.16.0 for job watching), and v0.11.0 skips local launch/restart whenever COMFYUI_URL is set for remote Tailscale hosts. |
+| [artokun/comfyui-mcp (Power-User Control Plane)](https://github.com/artokun/comfyui-mcp) *(approaching review: 19d / 21d)* | Power users wanting automated workflow debugging, Mermaid graph conversion, and active VRAM management on 16GB rigs. | MIT | Field observation | Community-maintained; verify compatibility alongside Comfy-Org's first-party comfy-mcp updates. |
 | [Wan 2.2 (5B & A14B Apache-2.0 Video)](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B) | Commercial-safe local video generation on consumer NVIDIA GPUs. | 6-15 GB VRAM via WanGP MMGP v4 | Official documentation | Newer Wan 3.0 and Wan 2.6 releases remain closed cloud APIs with no published local weights. |
 | [Qwen-Image-2.1 (7B DiT Native RGBA)](https://huggingface.co/Qwen/Qwen-Image-2.1) | Non-commercial design assets, typography, and layered transparent image editing. | 4.2-9.1 GB VRAM (INT8 / leejet GGUF) | Official documentation | Non-commercial license; swap to Apache-2.0 FLUX.2 Klein for commercial production graphics. |
 | [HeyGen Hyperframes](https://github.com/heygen-com/hyperframes) | Code-driven product demos and technical videos where diffusion flicker is undesirable. | MIT | Official documentation | Designed for structured UI/data motion graphics rather than photorealistic live-action video. |

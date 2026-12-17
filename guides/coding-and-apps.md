@@ -8,7 +8,7 @@ order: 2
 [Home](../README.md) / Guides / Coding & Apps
 
 <!-- swissknife:begin status-banner -->
-*Last verified: 2026-12-15 · All tracked links healthy · 8 upstream release(s) queued ([System Status](../STATUS.md)) · [For AI Agents (`llms.txt`)](../llms.txt)*
+*Last verified: 2026-12-17 · All tracked links healthy · 9 upstream release(s) queued ([System Status](../STATUS.md)) · [For AI Agents (`llms.txt`)](../llms.txt)*
 <!-- swissknife:end -->
 
 # Coding & Apps
@@ -18,7 +18,7 @@ High-reliability software engineering with AI agents comes down to three habits:
 ## Active Brain & Harness Anchors
 
 <!-- swissknife:begin slot id=cloud-flagship -->
-**Active Anchor — [Google AI Studio (Gemini 4 Hydrogen & 3.8 Flash)](https://aistudio.google.com/)** *(approaching review: 17d / 21d)*
+**Active Anchor — [Google AI Studio (Gemini 4 Hydrogen & 3.8 Flash)](https://aistudio.google.com/)** *(approaching review: 19d / 21d)*
 
 Google's primary card-free developer API gateway serving Gemini 4 Hydrogen with a 1,048,576-token unified context window, multimodal inputs, and four thinking levels alongside Gemini Decision 1.
 
@@ -53,7 +53,7 @@ Minimal, hackable agent kernel with built-in /llama router support, /v1/systemon
 <!-- swissknife:begin table tag=coding-tool -->
 | Entry | Best Used For | Key Specs | Evidence | Primary Limitation |
 | :--- | :--- | :--- | :--- | :--- |
-| [Rex Terminal & Persistent Session Server (Superlogical)](https://www.superlogical.com/rex/docs/installation) *(approaching review: 17d / 21d)* | Running a 16GB M4 Mac mini as a 24/7 remote AI cockpit alongside Pi and @earendil-works/pi-durable. | 24/7 Persistent Agent Terminal Server (Pragmatic Exception) | Official documentation | Proprietary software currently in invite/Discord public beta; pragmatic exception chosen for first-class Pi OSC 7501 integration. |
+| [Rex Terminal & Persistent Session Server (Superlogical)](https://www.superlogical.com/rex/docs/installation) *(approaching review: 19d / 21d)* | Running a 16GB M4 Mac mini as a 24/7 remote AI cockpit alongside Pi and @earendil-works/pi-durable. | 24/7 Persistent Agent Terminal Server (Pragmatic Exception) | Official documentation | Proprietary software currently in invite/Discord public beta; pragmatic exception chosen for first-class Pi OSC 7501 integration. |
 | [Microsoft Playwright MCP](https://github.com/microsoft/playwright-mcp) | Verifying web applications, forms, and visual regressions directly from Pi, OpenCode, or Antigravity. | Apache-2.0 | Official documentation | Accessibility snapshots cannot inspect inside closed Shadow DOM. |
 | [Upstash Context7 (ctx7 & @upstash/context7-pi)](https://github.com/upstash/context7) | Working with fast-moving web, Python, or mobile SDKs. | MIT | Primary evaluation | Pin local Context7 servers to >= 2.1.3 (CVE-2026-75130) and explicitly instruct agents in AGENTS.md to call it. |
 | [Sentry MobileBuildMCP](https://github.com/getsentry/MobileBuildMCP) | Native Apple Swift/iOS/macOS development on Apple Silicon Macs. | MIT | Official documentation | Stops at Apple builds and simulators; physical USB Android/iOS UI testing requires separate device tooling. |

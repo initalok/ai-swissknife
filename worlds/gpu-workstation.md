@@ -9,7 +9,7 @@ order: 3
 [Home](../README.md) / Compute Worlds / Discrete GPU PC
 
 <!-- swissknife:begin status-banner -->
-*Last verified: 2026-12-15 · All tracked links healthy · 8 upstream release(s) queued ([System Status](../STATUS.md)) · [For AI Agents (`llms.txt`)](../llms.txt)*
+*Last verified: 2026-12-17 · All tracked links healthy · 9 upstream release(s) queued ([System Status](../STATUS.md)) · [For AI Agents (`llms.txt`)](../llms.txt)*
 <!-- swissknife:end -->
 
 # Discrete GPU PC (16GB VRAM + 64GB RAM)

@@ -9,7 +9,7 @@ order: 2
 [Home](../README.md) / Compute Worlds / Apple Silicon Mac
 
 <!-- swissknife:begin status-banner -->
-*Last verified: 2026-12-15 · All tracked links healthy · 8 upstream release(s) queued ([System Status](../STATUS.md)) · [For AI Agents (`llms.txt`)](../llms.txt)*
+*Last verified: 2026-12-17 · All tracked links healthy · 9 upstream release(s) queued ([System Status](../STATUS.md)) · [For AI Agents (`llms.txt`)](../llms.txt)*
 <!-- swissknife:end -->
 
 # Apple Silicon Mac (16GB M4 Mac mini 24/7 Server)
@@ -24,7 +24,7 @@ Rather than forcing 27B–80B weights onto a 16GB unified-memory ceiling, let th
 - **Production Sandboxing (`nono v0.82.0`):** Wrap 24/7 sessions in native macOS Seatbelt via `nono pull nolabs-ai/pi && nono run --profile nolabs-ai/pi -- pi` with macOS Keychain `--credential` injection and `--rollback`.
 
 <!-- swissknife:begin slot id=mac-server -->
-**Active Anchor — [Rex Terminal & Persistent Session Server (Superlogical)](https://www.superlogical.com/rex/docs/installation)** *(approaching review: 17d / 21d)*
+**Active Anchor — [Rex Terminal & Persistent Session Server (Superlogical)](https://www.superlogical.com/rex/docs/installation)** *(approaching review: 19d / 21d)*
 
 Native libghostty terminal and persistent server by Mitchell Hashimoto where agent tabs live on your Mac/Linux host, survive laptop disconnects, integrate natively with Pi (rex skill setup + OSC 7501 status tabs), and include built-in Tailscale networking.
 
@@ -76,7 +76,7 @@ mlx_lm.server --model mlx-community/Qwen3.5-9B-4bit --host 127.0.0.1 --port 8080
 | [OpenCode CLI & Desktop](https://github.com/anomalyco/opencode) | Default local coding harness for newcomers and teams wanting safe out-of-the-box permission prompts. | Mature Newcomer & Team CLI | Primary evaluation | Place baseURL strictly inside options, name the file opencode.json (no leading dot), and never name your custom provider 'openai'. |
 | [Pi Coding Agent (+ @earendil-works/pi-durable)](https://github.com/earendil-works/pi) | Flagship developer anchor: run naked in 5 minutes, or optionally rice across 6 modular rungs (LoRA, sandbox, smart MCP, durability, mobile HITL, ComfyUI). | Flagship Mod-Able Developer Kernel | Primary evaluation | Intentionally omits built-in per-tool approval prompts; pair with gondolin, nono, or safeagents before autonomous runs. |
 | [Apple MLX (mlx-lm)](https://github.com/ml-explore/mlx-lm) | Primary local LLM serving engine on Apple Silicon Macs (Mac mini, MacBook Pro, Mac Studio). | MIT | Primary evaluation | On 16GB Macs (~10.7 GB default wired GPU limit), run 4B-12B MLX models locally; 27B MLX checkpoints require 24-32GB+ unified memory. |
-| [Rex Terminal & Persistent Session Server (Superlogical)](https://www.superlogical.com/rex/docs/installation) *(approaching review: 17d / 21d)* | Running a 16GB M4 Mac mini as a 24/7 remote AI cockpit alongside Pi and @earendil-works/pi-durable. | 24/7 Persistent Agent Terminal Server (Pragmatic Exception) | Official documentation | Proprietary software currently in invite/Discord public beta; pragmatic exception chosen for first-class Pi OSC 7501 integration. |
+| [Rex Terminal & Persistent Session Server (Superlogical)](https://www.superlogical.com/rex/docs/installation) *(approaching review: 19d / 21d)* | Running a 16GB M4 Mac mini as a 24/7 remote AI cockpit alongside Pi and @earendil-works/pi-durable. | 24/7 Persistent Agent Terminal Server (Pragmatic Exception) | Official documentation | Proprietary software currently in invite/Discord public beta; pragmatic exception chosen for first-class Pi OSC 7501 integration. |
 | [Gemma 4 Family (12B Tri-Modal & 26B-A4B Vision)](https://ai.google.dev/gemma) | 8GB-12GB laptops needing local chat/audio, or ultra-fast 16GB vision and general chat. | 8.5 GB (12B) to 14 GB (26B-A4B) | Official documentation | Only E2B, E4B, and 12B process audio; the 26B-A4B MoE checkpoint is Text + Vision only. |
 | [Laya 0.5 (Multimodal System-1 Decision Model)](https://github.com/NandhaKishorM/laya) | Fast zero-output-token tool-safety gating, routing, and memory relevance checks without using GPU VRAM. | 678-846 MB (CPU / NPU / WebGPU) | Official documentation | Threshold decisions on calibrated probabilities rather than raw confidence scores; optional vegaml-learn add-on is non-commercial. |
 | [Qwen3.5-9B (Multimodal Hybrid DeltaNet)](https://huggingface.co/Qwen/Qwen3.5-9B) | Fast local helper, screenshot triage, and offline coding/edits on a base 16GB M4 Mac mini or 8GB-12GB GPU laptop. | ~5.6 GB (4-bit MLX / Q4 GGUF, 262K native ctx) | Official documentation | Trails 27B+ backbones on complex multi-file refactors; route heavy coding tasks to GPU PC or $0 Cloud. |

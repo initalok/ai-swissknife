@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-17",
   "deltas": {
     "release_updates": [
       {
@@ -65,6 +65,14 @@
         "latest_release": "v0.6.0",
         "breaking_signal": false,
         "url": "https://github.com/NandhaKishorM/laya"
+      },
+      {
+        "id": "nono",
+        "name": "nolabs-ai/nono v0.82 (macOS Seatbelt & Linux Landlock Sandbox)",
+        "reviewed_release": "v0.82.0",
+        "latest_release": "v0.84.0",
+        "breaking_signal": false,
+        "url": "https://github.com/nolabs-ai/nono"
       }
     ],
     "decision_reviews": [
@@ -88,97 +96,97 @@
       {
         "id": "google-ai-studio",
         "kind": "gateway",
-        "age_days": 17,
+        "age_days": 19,
         "ttl_days": 21
       },
       {
         "id": "zhipu-bigmodel",
         "kind": "gateway",
-        "age_days": 17,
+        "age_days": 19,
         "ttl_days": 21
       },
       {
         "id": "nvidia-nim",
         "kind": "gateway",
-        "age_days": 17,
+        "age_days": 19,
         "ttl_days": 21
       },
       {
         "id": "openrouter-free",
         "kind": "gateway",
-        "age_days": 17,
+        "age_days": 19,
         "ttl_days": 21
       },
       {
         "id": "groq-cloud",
         "kind": "gateway",
-        "age_days": 17,
+        "age_days": 19,
         "ttl_days": 21
       },
       {
         "id": "cloudflare-workers-ai",
         "kind": "gateway",
-        "age_days": 17,
+        "age_days": 19,
         "ttl_days": 21
       },
       {
         "id": "exa-search",
         "kind": "tool",
-        "age_days": 17,
+        "age_days": 19,
         "ttl_days": 21
       },
       {
         "id": "lm-link",
         "kind": "fabric",
-        "age_days": 17,
+        "age_days": 19,
         "ttl_days": 21
       },
       {
         "id": "pi-mobile-voice",
         "kind": "mobile",
-        "age_days": 17,
+        "age_days": 19,
         "ttl_days": 21
       },
       {
         "id": "google-antigravity",
         "kind": "harness",
-        "age_days": 17,
+        "age_days": 19,
         "ttl_days": 21
       },
       {
         "id": "rex",
         "kind": "tool",
-        "age_days": 17,
+        "age_days": 19,
         "ttl_days": 21
       },
       {
         "id": "wangp",
         "kind": "runtime",
-        "age_days": 17,
+        "age_days": 19,
         "ttl_days": 21
       },
       {
         "id": "comfy-mcp",
         "kind": "mcp",
-        "age_days": 17,
+        "age_days": 19,
         "ttl_days": 21
       },
       {
         "id": "comfyui-mcp",
         "kind": "mcp",
-        "age_days": 17,
+        "age_days": 19,
         "ttl_days": 21
       },
       {
         "id": "pi-obsidian-memory",
         "kind": "memory",
-        "age_days": 17,
+        "age_days": 19,
         "ttl_days": 21
       },
       {
         "id": "gondolin",
         "kind": "tool",
-        "age_days": 17,
+        "age_days": 19,
         "ttl_days": 21
       }
     ],
