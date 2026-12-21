@@ -4,9 +4,10 @@ import tempfile
 import unittest
 from datetime import date
 from pathlib import Path
+from unittest.mock import patch
 
 from swissknife.engine import build_snapshot, evaluate_workspace, query_entries, resolve_slot, resolve_specialist
-from swissknife.probes import BREAKING_KEYWORDS_RE, HF_COLLECTION_RE, SEMVER_TAG_RE
+from swissknife.probes import BREAKING_KEYWORDS_RE, HF_COLLECTION_RE, SEMVER_TAG_RE, compute_freshness, run_lru_probe
 from swissknife.store import load_workspace
 from swissknife.validate import validate_workspace
 
@@ -268,7 +269,10 @@ entries:
             root = Path(tmp)
             _build_fixture_repo(root)
             ws = load_workspace(root)
-            snap = build_snapshot(ws, as_of=date(2026, 12, 27))
+            snap_grace = build_snapshot(ws, as_of=date(2026, 12, 27))
+            self.assertEqual(snap_grace["counts"]["watch_active"], 1)
+            self.assertEqual(snap_grace["counts"]["watch_expired"], 0)
+            snap = build_snapshot(ws, as_of=date(2027, 1, 10))
             self.assertEqual(snap["counts"]["watch_active"], 0)
             self.assertEqual(snap["counts"]["watch_expired"], 1)
 
@@ -296,6 +300,55 @@ entries:
 
         self.assertIsNotNone(BREAKING_KEYWORDS_RE.search("Breaking Change: removed telemetry"))
         self.assertIsNone(BREAKING_KEYWORDS_RE.search("when a profile is renamed, moved or removed"))
+        self.assertIsNone(BREAKING_KEYWORDS_RE.search("Old tool output is archived, not lost"))
+        self.assertIsNone(BREAKING_KEYWORDS_RE.search("Hexagon HMX path (no longer needed)"))
+
+    def test_pr0_stale_http200_grace_and_sticky_breaking_on_exception(self) -> None:
+        grace = compute_freshness(
+            last_verified="2026-11-28",
+            decay_class="volatile",
+            lifecycle="operational",
+            record={"http_status": 200, "consecutive_fails": 0},
+            as_of=date(2026, 12, 21),
+        )
+        self.assertEqual(grace.status, "stale")
+        self.assertTrue(grace.eligible_for_agents)
+
+        expired = compute_freshness(
+            last_verified="2026-11-28",
+            decay_class="volatile",
+            lifecycle="operational",
+            record={"http_status": 200, "consecutive_fails": 0},
+            as_of=date(2027, 1, 10),
+        )
+        self.assertEqual(expired.status, "stale")
+        self.assertFalse(expired.eligible_for_agents)
+
+        unprobed = compute_freshness(
+            last_verified="2026-11-28",
+            decay_class="volatile",
+            lifecycle="operational",
+            record=None,
+            as_of=date(2026, 12, 21),
+        )
+        self.assertFalse(unprobed.eligible_for_agents)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            _build_fixture_repo(root)
+            ws = load_workspace(root)
+            ws.health_state["entry:pi"] = {
+                "last_checked": "1970-01-01T00:00:00Z",
+                "http_status": 200,
+                "latest_release_tag": "v2.0.0",
+                "release_breaking_signal": True,
+                "consecutive_fails": 0,
+            }
+            with patch("swissknife.probes.PROBE_CHAIN", (lambda url, prev, strat: (_ for _ in ()).throw(RuntimeError("boom")))):
+                out = run_lru_probe(ws, root=root, limit=100)
+            pi_rec = next(r for r in out["results"] if r["key"] == "entry:pi")
+            self.assertTrue(pi_rec["release_breaking_signal"])
+            self.assertEqual(pi_rec["consecutive_fails"], 1)
 
     def test_three_bucket_watch_list_and_flexible_caps(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
@@ -317,7 +370,7 @@ entries:
             self.assertEqual(len(ws.watch_models), 10)
             self.assertEqual(validate_workspace(ws), [])
 
-            snap = build_snapshot(ws, as_of=date(2026, 12, 27))
+            snap = build_snapshot(ws, as_of=date(2027, 1, 10))
             self.assertEqual(snap["watch"]["models"], [])
             self.assertGreaterEqual(snap["counts"]["watch_expired"], 10)
 
