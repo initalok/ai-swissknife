@@ -8,7 +8,7 @@ order: 1
 [Home](../README.md) / Research / Harness Adapters & In-Harness RL
 
 <!-- swissknife:begin status-banner -->
-*Last verified: 2026-12-17 · All tracked links healthy · 9 upstream release(s) queued ([System Status](../STATUS.md)) · [For AI Agents (`llms.txt`)](../llms.txt)*
+*Last verified: 2026-12-21 · 16 item(s) flagged for review · 10 upstream release(s) queued ([System Status](../STATUS.md)) · [For AI Agents (`llms.txt`)](../llms.txt)*
 <!-- swissknife:end -->
 
 # Harness Adapters & In-Harness Reinforcement Learning

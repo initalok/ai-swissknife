@@ -8,7 +8,7 @@ order: 4
 [Home](../README.md) / Orientation / Why This Stack
 
 <!-- swissknife:begin status-banner -->
-*Last verified: 2026-12-17 · All tracked links healthy · 9 upstream release(s) queued ([System Status](../STATUS.md)) · [For AI Agents (`llms.txt`)](../llms.txt)*
+*Last verified: 2026-12-21 · 16 item(s) flagged for review · 10 upstream release(s) queued ([System Status](../STATUS.md)) · [For AI Agents (`llms.txt`)](../llms.txt)*
 <!-- swissknife:end -->
 
 # Why This Stack (Decision Records)
@@ -19,7 +19,7 @@ Every decision below states **serious alternatives evaluated**, **valid situatio
 
 <!-- swissknife:begin decisions-index -->
 <a id="adr-why-pi-and-opencode"></a>
-### Pair OpenCode (Newcomer Anchor) with Pi (Flagship Developer Kernel) (`Accepted`)
+### Pair OpenCode (Newcomer Anchor) with Pi (Flagship Developer Kernel) (`Accepted`) *(review flagged — see Status)*
 
 - **The job:** Give newcomers safe, frictionless local coding on day one while giving developers a minimal, infinitely mod-able harness.
 - **Current anchor:** [Pi Coding Agent (+ @earendil-works/pi-durable)](https://github.com/earendil-works/pi), [OpenCode CLI & Desktop](https://github.com/anomalyco/opencode)
@@ -57,7 +57,7 @@ Every decision below states **serious alternatives evaluated**, **valid situatio
 - *Recorded 2026-11-28*
 
 <a id="adr-why-wangp-and-comfyui"></a>
-### Split Local Media Into Turnkey Low-VRAM (WanGP) vs. Programmable Agent Engine (ComfyUI + MCP) (`Accepted`)
+### Split Local Media Into Turnkey Low-VRAM (WanGP) vs. Programmable Agent Engine (ComfyUI + MCP) (`Accepted`) *(review flagged — see Status)*
 
 - **The job:** Give newcomers an easy 6-16GB all-in-one local media studio while giving developers an agent-controllable node-graph server.
 - **Current anchor:** [WanGP v20.21 (One-Stop Low-VRAM Media Studio)](https://github.com/deepbeepmeep/WanGP), [ComfyUI (Comfy-Org Programmable Node Graph)](https://github.com/Comfy-Org/ComfyUI), [Comfy-Org Official comfy-mcp (Local & Cloud)](https://github.com/Comfy-Org/comfy-mcp), [Wan 2.2 (5B & A14B Apache-2.0 Video)](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B)
@@ -69,7 +69,7 @@ Every decision below states **serious alternatives evaluated**, **valid situatio
 - *Recorded 2026-11-28*
 
 <a id="adr-why-google-cloud"></a>
-### Anchor Zero-Card Cloud on Google AI Studio (Gemini 4 Hydrogen) & Antigravity (`Accepted`)
+### Anchor Zero-Card Cloud on Google AI Studio (Gemini 4 Hydrogen) & Antigravity (`Accepted`) *(review flagged — see Status)*
 
 - **The job:** Provide genuinely usable $0 cloud compute for beginners, students, and multi-step coding agents without a credit card.
 - **Current anchor:** [Google AI Studio (Gemini 4 Hydrogen & 3.8 Flash)](https://aistudio.google.com/), [Google Antigravity ($0 Individual Tier)](https://antigravity.google/)
@@ -81,7 +81,7 @@ Every decision below states **serious alternatives evaluated**, **valid situatio
 - *Recorded 2026-11-28*
 
 <a id="adr-why-mobile-hitl"></a>
-### Treat Mobile Strictly as Human Communicator & HITL Steering Surface (`Accepted`)
+### Treat Mobile Strictly as Human Communicator & HITL Steering Surface (`Accepted`) *(review flagged — see Status)*
 
 - **The job:** Keep human judgment, approvals, voice intent, and camera capture in your pocket while heavy compute stays on Mac/PC/Cloud.
 - **Current anchor:** [pi-mobile (Multi-Box Tailscale HTTPS & Voice Mode)](https://pi.dev/packages/pi-mobile), [ayagmar/pi-mobile (Native Android Compose Client)](https://github.com/ayagmar/pi-mobile), [smixs/pi-durable-telegram (Durable Async Telegram Bot)](https://github.com/smixs/pi-durable-telegram)
@@ -92,7 +92,7 @@ Every decision below states **serious alternatives evaluated**, **valid situatio
 - *Recorded 2026-11-28*
 
 <a id="adr-why-tailscale-and-lm-link"></a>
-### Connect Compute Worlds via Loopback + Tailscale Serve (Dev) & LM Link (Zero-Config) (`Accepted`)
+### Connect Compute Worlds via Loopback + Tailscale Serve (Dev) & LM Link (Zero-Config) (`Accepted`) *(review flagged — see Status)*
 
 - **The job:** Bridge Mac mini, discrete GPU PC, and mobile HITL clients securely with zero open router ports.
 - **Current anchor:** [Tailscale Serve (Loopback-to-Tailnet HTTPS Mesh)](https://tailscale.com/kb/1312/serve), [LM Link (Tailscale tsnet Zero-VPN GPU Sharing)](https://lmstudio.ai/docs/lmlink)
@@ -103,7 +103,7 @@ Every decision below states **serious alternatives evaluated**, **valid situatio
 - *Recorded 2026-11-28*
 
 <a id="adr-why-sandboxes-and-safety"></a>
-### Layer OS/VM Isolation (gondolin / nono) with Tool-Call Auditing (safeagents / Laya) (`Accepted`)
+### Layer OS/VM Isolation (gondolin / nono) with Tool-Call Auditing (safeagents / Laya) (`Accepted`) *(review flagged — see Status)*
 
 - **The job:** Prevent credential exfiltration and destructive shell mistakes when running autonomous or unfiltered local agents.
 - **Current anchor:** [Hugging Face safeagents Proxy](https://github.com/huggingface/safeagents), [earendil-works/gondolin (libkrun Micro-VM + Secret Proxy)](https://github.com/earendil-works/gondolin), [nolabs-ai/nono v0.82 (macOS Seatbelt & Linux Landlock Sandbox)](https://github.com/nolabs-ai/nono), [Laya 0.5 (Multimodal System-1 Decision Model)](https://github.com/NandhaKishorM/laya)
@@ -114,7 +114,7 @@ Every decision below states **serious alternatives evaluated**, **valid situatio
 - *Recorded 2026-11-28*
 
 <a id="adr-why-markdown-memory"></a>
-### Keep Long-Term Agent Memory in Plain Markdown Vaults with KV-Cache-Stable Injection (`Accepted`)
+### Keep Long-Term Agent Memory in Plain Markdown Vaults with KV-Cache-Stable Injection (`Accepted`) *(review flagged — see Status)*
 
 - **The job:** Build durable personal and project memory that humans can read, edit, and sync across devices without destroying local inference speed.
 - **Current anchor:** [Obsidian Official Agent Skills (1.2.3 + defuddle + obsidian-headless)](https://github.com/obsidianmd/obsidian-skills), [tobi/qmd (Local BM25 + Vector Markdown Search & MCP)](https://github.com/tobi/qmd), [pi-obsidian-memory (KV-Cache-Stable Vault Memory for Pi)](https://github.com/the-matt-moo/pi-obsidian-memory)

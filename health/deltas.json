@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-21",
   "deltas": {
     "release_updates": [
       {
         "id": "opencode",
         "name": "OpenCode CLI & Desktop",
         "reviewed_release": "v2.4.2",
-        "latest_release": "v2.5.1",
+        "latest_release": "v2.6.6",
         "breaking_signal": false,
         "url": "https://github.com/anomalyco/opencode"
       },
@@ -14,23 +14,23 @@
         "id": "pi",
         "name": "Pi Coding Agent (+ @earendil-works/pi-durable)",
         "reviewed_release": "v1.7.0",
-        "latest_release": "v1.9.0",
-        "breaking_signal": false,
+        "latest_release": "v1.10.0",
+        "breaking_signal": true,
         "url": "https://github.com/earendil-works/pi"
       },
       {
         "id": "hermes-agent",
         "name": "Hermes Agent",
         "reviewed_release": "v0.23.5",
-        "latest_release": "v1.0.0",
-        "breaking_signal": true,
+        "latest_release": "v1.0.8",
+        "breaking_signal": false,
         "url": "https://github.com/NousResearch/hermes-agent"
       },
       {
         "id": "llama-cpp",
         "name": "llama.cpp (Mainline GGUF Server & Router)",
         "reviewed_release": "v1.1.0",
-        "latest_release": "v1.1.1",
+        "latest_release": "v1.2.0",
         "breaking_signal": true,
         "url": "https://github.com/ggml-org/llama.cpp"
       },
@@ -38,7 +38,7 @@
         "id": "wangp",
         "name": "WanGP v20.21 (One-Stop Low-VRAM Media Studio)",
         "reviewed_release": "manager-v0.1.21",
-        "latest_release": "manager-v0.1.22",
+        "latest_release": "manager-v0.1.25",
         "breaking_signal": false,
         "url": "https://github.com/deepbeepmeep/WanGP"
       },
@@ -46,9 +46,17 @@
         "id": "comfyui",
         "name": "ComfyUI (Comfy-Org Programmable Node Graph)",
         "reviewed_release": "v0.46.0",
-        "latest_release": "v0.48.0",
+        "latest_release": "v0.49.0",
         "breaking_signal": false,
         "url": "https://github.com/Comfy-Org/ComfyUI"
+      },
+      {
+        "id": "comfy-mcp",
+        "name": "Comfy-Org Official comfy-mcp (Local & Cloud)",
+        "reviewed_release": "v0.11.0",
+        "latest_release": "v0.13.0",
+        "breaking_signal": false,
+        "url": "https://github.com/Comfy-Org/comfy-mcp"
       },
       {
         "id": "obsidian-skills",
@@ -77,6 +85,19 @@
     ],
     "decision_reviews": [
       {
+        "decision_id": "adr-why-pi-and-opencode",
+        "title": "Pair OpenCode (Newcomer Anchor) with Pi (Flagship Developer Kernel)",
+        "reversal_trigger": "Another MIT-licensed harness matches Pi's transparency, built-in llama.cpp/LoRA ecosystem, and modular durability with lower operational friction.",
+        "triggers": [
+          {
+            "anchor_id": "pi",
+            "status": "fresh",
+            "release_delta": true,
+            "breaking_signal": true
+          }
+        ]
+      },
+      {
         "decision_id": "adr-why-llama-cpp-and-mlx",
         "title": "Use llama.cpp (NVIDIA/Cross-Platform) & MLX (Apple Silicon) Over Ollama Defaults",
         "reversal_trigger": "Ollama defaults to agent-safe context sizes (>=32K) and resolves /v1 tool-calling stability, or a unified engine surpasses both llama.cpp and MLX.",
@@ -88,108 +109,198 @@
             "breaking_signal": true
           }
         ]
+      },
+      {
+        "decision_id": "adr-why-wangp-and-comfyui",
+        "title": "Split Local Media Into Turnkey Low-VRAM (WanGP) vs. Programmable Agent Engine (ComfyUI + MCP)",
+        "reversal_trigger": "ComfyUI matches WanGP's out-of-the-box 6-8GB VRAM memory management, or a newer permissive open video model supersedes Wan 2.2 on 16GB cards.",
+        "triggers": [
+          {
+            "anchor_id": "wangp",
+            "status": "stale",
+            "release_delta": true,
+            "breaking_signal": false
+          },
+          {
+            "anchor_id": "comfy-mcp",
+            "status": "stale",
+            "release_delta": true,
+            "breaking_signal": false
+          }
+        ]
+      },
+      {
+        "decision_id": "adr-why-google-cloud",
+        "title": "Anchor Zero-Card Cloud on Google AI Studio (Gemini 4 Hydrogen) & Antigravity",
+        "reversal_trigger": "Google requires a credit card on AI Studio Free Tier or reduces free token throughput below multi-step coding agent viability.",
+        "triggers": [
+          {
+            "anchor_id": "google-ai-studio",
+            "status": "stale",
+            "release_delta": false,
+            "breaking_signal": false
+          },
+          {
+            "anchor_id": "google-antigravity",
+            "status": "stale",
+            "release_delta": false,
+            "breaking_signal": false
+          }
+        ]
+      },
+      {
+        "decision_id": "adr-why-mobile-hitl",
+        "title": "Treat Mobile Strictly as Human Communicator & HITL Steering Surface",
+        "reversal_trigger": "Mobile NPUs and unified RAM sustain 16GB+ workstation-class memory bandwidth without thermal throttling.",
+        "triggers": [
+          {
+            "anchor_id": "pi-mobile-voice",
+            "status": "stale",
+            "release_delta": false,
+            "breaking_signal": false
+          }
+        ]
+      },
+      {
+        "decision_id": "adr-why-tailscale-and-lm-link",
+        "title": "Connect Compute Worlds via Loopback + Tailscale Serve (Dev) & LM Link (Zero-Config)",
+        "reversal_trigger": "LM Link leaves free preview with restrictive pricing (affecting newcomers), or an open zero-trust mesh standard supersedes Tailscale.",
+        "triggers": [
+          {
+            "anchor_id": "lm-link",
+            "status": "stale",
+            "release_delta": false,
+            "breaking_signal": false
+          }
+        ]
+      },
+      {
+        "decision_id": "adr-why-sandboxes-and-safety",
+        "title": "Layer OS/VM Isolation (gondolin / nono) with Tool-Call Auditing (safeagents / Laya)",
+        "reversal_trigger": "OS vendors ship native, zero-config capability sandboxes with built-in HTTP secret injection directly in macOS and Linux shells.",
+        "triggers": [
+          {
+            "anchor_id": "gondolin",
+            "status": "stale",
+            "release_delta": false,
+            "breaking_signal": false
+          }
+        ]
+      },
+      {
+        "decision_id": "adr-why-markdown-memory",
+        "title": "Keep Long-Term Agent Memory in Plain Markdown Vaults with KV-Cache-Stable Injection",
+        "reversal_trigger": "Local inference runtimes support arbitrary non-prefix KV-cache reuse without prefill latency penalties.",
+        "triggers": [
+          {
+            "anchor_id": "pi-obsidian-memory",
+            "status": "stale",
+            "release_delta": false,
+            "breaking_signal": false
+          }
+        ]
       }
     ],
     "reverify_upstream": [],
-    "stale": [],
-    "aging": [
+    "stale": [
       {
         "id": "google-ai-studio",
         "kind": "gateway",
-        "age_days": 19,
+        "age_days": 23,
         "ttl_days": 21
       },
       {
         "id": "zhipu-bigmodel",
         "kind": "gateway",
-        "age_days": 19,
+        "age_days": 23,
         "ttl_days": 21
       },
       {
         "id": "nvidia-nim",
         "kind": "gateway",
-        "age_days": 19,
+        "age_days": 23,
         "ttl_days": 21
       },
       {
         "id": "openrouter-free",
         "kind": "gateway",
-        "age_days": 19,
+        "age_days": 23,
         "ttl_days": 21
       },
       {
         "id": "groq-cloud",
         "kind": "gateway",
-        "age_days": 19,
+        "age_days": 23,
         "ttl_days": 21
       },
       {
         "id": "cloudflare-workers-ai",
         "kind": "gateway",
-        "age_days": 19,
+        "age_days": 23,
         "ttl_days": 21
       },
       {
         "id": "exa-search",
         "kind": "tool",
-        "age_days": 19,
+        "age_days": 23,
         "ttl_days": 21
       },
       {
         "id": "lm-link",
         "kind": "fabric",
-        "age_days": 19,
+        "age_days": 23,
         "ttl_days": 21
       },
       {
         "id": "pi-mobile-voice",
         "kind": "mobile",
-        "age_days": 19,
+        "age_days": 23,
         "ttl_days": 21
       },
       {
         "id": "google-antigravity",
         "kind": "harness",
-        "age_days": 19,
+        "age_days": 23,
         "ttl_days": 21
       },
       {
         "id": "rex",
         "kind": "tool",
-        "age_days": 19,
+        "age_days": 23,
         "ttl_days": 21
       },
       {
         "id": "wangp",
         "kind": "runtime",
-        "age_days": 19,
+        "age_days": 23,
         "ttl_days": 21
       },
       {
         "id": "comfy-mcp",
         "kind": "mcp",
-        "age_days": 19,
+        "age_days": 23,
         "ttl_days": 21
       },
       {
         "id": "comfyui-mcp",
         "kind": "mcp",
-        "age_days": 19,
+        "age_days": 23,
         "ttl_days": 21
       },
       {
         "id": "pi-obsidian-memory",
         "kind": "memory",
-        "age_days": 19,
+        "age_days": 23,
         "ttl_days": 21
       },
       {
         "id": "gondolin",
         "kind": "tool",
-        "age_days": 19,
+        "age_days": 23,
         "ttl_days": 21
       }
     ],
+    "aging": [],
     "degraded": [],
     "retirement_candidates": []
   }

@@ -9,7 +9,7 @@ order: 4
 [Home](../README.md) / Compute Worlds / Mobile as Human Communicator (HITL)
 
 <!-- swissknife:begin status-banner -->
-*Last verified: 2026-12-17 · All tracked links healthy · 9 upstream release(s) queued ([System Status](../STATUS.md)) · [For AI Agents (`llms.txt`)](../llms.txt)*
+*Last verified: 2026-12-21 · 16 item(s) flagged for review · 10 upstream release(s) queued ([System Status](../STATUS.md)) · [For AI Agents (`llms.txt`)](../llms.txt)*
 <!-- swissknife:end -->
 
 # Mobile as Human Communicator (HITL)
@@ -37,7 +37,7 @@ Phones are terrible at brute-forcing 27B coding models on battery—and brillian
 ## Active Mobile HITL Slot & Tools
 
 <!-- swissknife:begin slot id=mobile-hitl-primary -->
-**Active Anchor — [pi-mobile (Multi-Box Tailscale HTTPS & Voice Mode)](https://pi.dev/packages/pi-mobile)** *(approaching review: 19d / 21d)*
+**Active Anchor — [pi-mobile (Multi-Box Tailscale HTTPS & Voice Mode)](https://pi.dev/packages/pi-mobile)** *(needs re-verification — excluded from agent routing)*
 
 E2E-encrypted Pi package uniting multiple computers (/remote add box) into one phone queue sorted by 'who needs you', answering any extension dialog with Voice Mode and 2-min desk-idle mute.
 
@@ -51,7 +51,7 @@ E2E-encrypted Pi package uniting multiple computers (/remote add box) into one p
 | Entry | Best Used For | Key Specs | Evidence | Primary Limitation |
 | :--- | :--- | :--- | :--- | :--- |
 | [Tailscale Serve (Loopback-to-Tailnet HTTPS Mesh)](https://tailscale.com/kb/1312/serve) | Developer standard for connecting Mac mini, NVIDIA GPU PC, and Android/iOS phones without opening router ports. | Encrypted Private Mesh (Dev Standard) | Official documentation | Automatic Let's Encrypt HTTPS certificates log machine.<tailnet>.ts.net hostnames in public CT logs; use neutral box names (e.g., box-a). |
-| [pi-mobile (Multi-Box Tailscale HTTPS & Voice Mode)](https://pi.dev/packages/pi-mobile) *(approaching review: 19d / 21d)* | Live hands-free HITL steering across a Mac mini, GPU PC, and cloud VM with spoken behavioral summaries and verbal confirmation. | Live Multi-Box Steering & Voice HITL | Official documentation | A paired phone equals shell access on your home machine; keep behind Tailscale ACLs and neutral hostnames. |
+| [pi-mobile (Multi-Box Tailscale HTTPS & Voice Mode)](https://pi.dev/packages/pi-mobile) *(needs re-verification — excluded from agent routing)* | Live hands-free HITL steering across a Mac mini, GPU PC, and cloud VM with spoken behavioral summaries and verbal confirmation. | Live Multi-Box Steering & Voice HITL | Official documentation | A paired phone equals shell access on your home machine; keep behind Tailscale ACLs and neutral hostnames. |
 | [ayagmar/pi-mobile (Native Android Compose Client)](https://github.com/ayagmar/pi-mobile) | Android developers wanting a dedicated native client with full /tree session branching on macOS or Linux hosts. | Native Android /tree Steering | Official documentation | Requires Tailscale active on both host and Android device plus the Node RPC bridge daemon. |
 | [smixs/pi-durable-telegram (Durable Async Telegram Bot)](https://github.com/smixs/pi-durable-telegram) | Zero-extra-app async HITL communication, multimodal mobile capture, and crash-resumable remote jobs. | Async Messaging HITL (Zero Open Ports) | Official documentation | One-command installer configures a Linux systemd user service; run manually or via launchd on macOS, and never run two pollers on one bot token. |
 | [dzianisv/opencode-mobile (Android HITL Client)](https://github.com/dzianisv/opencode-mobile) | Mobile approval and monitoring for OpenCode sessions without switching harnesses. | OpenCode Mobile Approvals | Official documentation | Always configure OPENCODE_SERVER_PASSWORD and route over Tailscale rather than unencrypted LAN. |
