@@ -139,7 +139,7 @@ def evaluate_workspace(ws: Workspace, as_of: date | None = None) -> dict[str, An
                 as_of=as_of,
             )
             payload = {**to_dict(w), "freshness": to_dict(wf)}
-            if wf.age_days > wf.ttl_days or wf.status == "degraded":
+            if wf.age_days > 2 * wf.ttl_days or wf.status == "degraded":
                 watch_expired.append(payload)
                 deltas["stale"].append({"id": f"watch:{bucket}:{w.id}", "kind": "watch-expired", "age_days": wf.age_days, "ttl_days": wf.ttl_days})
             else:

@@ -22,7 +22,7 @@ HF_COLLECTION_RE = re.compile(r"^https?://huggingface\.co/collections/([^/]+/[^/
 HF_MODEL_RE = re.compile(r"^https?://huggingface\.co/(?!datasets/|spaces/|collections/|blog/)([^/]+/[^/#?]+)")
 SEMVER_TAG_RE = re.compile(r"^v?(\d+)\.(\d+)\.(\d+)$")
 BREAKING_KEYWORDS_RE = re.compile(
-    r"(breaking\s+change|breaking:|deprecated|removed\s+support|no\s+longer\s+needed|superseded|archived)",
+    r"(breaking\s+change|breaking:|deprecated|removed\s+support|superseded)",
     re.IGNORECASE,
 )
 HTTP_HEADERS = {"User-Agent": "ai-swissknife-health-probe/6.0 (+https://github.com/initalok/ai-swissknife)"}
@@ -65,7 +65,16 @@ def compute_freshness(
         status = "fresh"
 
     score = 0 if status in ("degraded", "retired") else max(0, min(100, int(round((1.0 - min(ratio, 1.0)) * 100))))
-    eligible = status in ("fresh", "aging") and lifecycle not in ("monitor-only", "deprecated", "retired")
+    grace_eligible = (
+        status == "stale"
+        and 200 <= (hr.get("http_status") or 0) < 400
+        and age_days <= 2 * ttl_days
+    )
+    eligible = (status in ("fresh", "aging") or grace_eligible) and lifecycle not in (
+        "monitor-only",
+        "deprecated",
+        "retired",
+    )
 
     return Freshness(
         status=status,
@@ -269,7 +278,7 @@ def run_lru_probe(ws: Workspace, root: str | Path = ".", limit: int = 20, dry_ru
                 "upstream_archived": bool(prev.get("upstream_archived", False)),
                 "upstream_pushed_at": prev.get("upstream_pushed_at"),
                 "latest_release_tag": prev.get("latest_release_tag"),
-                "release_breaking_signal": False,
+                "release_breaking_signal": bool(prev.get("release_breaking_signal", False)),
                 "consecutive_fails": int(prev.get("consecutive_fails", 0)) + 1,
             }
         assert rec is not None

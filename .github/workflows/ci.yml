@@ -37,6 +37,7 @@ jobs:
       - name: Validate catalog & sync managed blocks
         run: |
           swissknife validate
-          swissknife sync
+          AS_OF=$(python -c 'import json; print(json.load(open("health/deltas.json"))["as_of"])')
+          swissknife sync --as-of "$AS_OF"
       - name: Fail if managed blocks or generated views drifted
         run: git diff --exit-code README.md STATUS.md docs/ worlds/ guides/ reference/ research/ llms.txt llms-full.txt dist/catalog.json health/deltas.json
