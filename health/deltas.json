@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-24",
   "deltas": {
     "release_updates": [
       {
         "id": "opencode",
         "name": "OpenCode CLI & Desktop",
         "reviewed_release": "v2.4.2",
-        "latest_release": "v2.6.6",
+        "latest_release": "v2.6.7",
         "breaking_signal": false,
         "url": "https://github.com/anomalyco/opencode"
       },
@@ -14,16 +14,16 @@
         "id": "pi",
         "name": "Pi Coding Agent (+ @earendil-works/pi-durable)",
         "reviewed_release": "v1.7.0",
-        "latest_release": "v1.10.0",
-        "breaking_signal": true,
+        "latest_release": "v1.11.0",
+        "breaking_signal": false,
         "url": "https://github.com/earendil-works/pi"
       },
       {
         "id": "hermes-agent",
         "name": "Hermes Agent",
         "reviewed_release": "v0.23.5",
-        "latest_release": "v1.0.8",
-        "breaking_signal": false,
+        "latest_release": "v1.1.0",
+        "breaking_signal": true,
         "url": "https://github.com/NousResearch/hermes-agent"
       },
       {
@@ -46,7 +46,7 @@
         "id": "comfyui",
         "name": "ComfyUI (Comfy-Org Programmable Node Graph)",
         "reviewed_release": "v0.46.0",
-        "latest_release": "v0.49.0",
+        "latest_release": "v0.50.0",
         "breaking_signal": false,
         "url": "https://github.com/Comfy-Org/ComfyUI"
       },
@@ -54,7 +54,7 @@
         "id": "comfy-mcp",
         "name": "Comfy-Org Official comfy-mcp (Local & Cloud)",
         "reviewed_release": "v0.11.0",
-        "latest_release": "v0.13.0",
+        "latest_release": "v0.14.0",
         "breaking_signal": false,
         "url": "https://github.com/Comfy-Org/comfy-mcp"
       },
@@ -84,19 +84,6 @@
       }
     ],
     "decision_reviews": [
-      {
-        "decision_id": "adr-why-pi-and-opencode",
-        "title": "Pair OpenCode (Newcomer Anchor) with Pi (Flagship Developer Kernel)",
-        "reversal_trigger": "Another MIT-licensed harness matches Pi's transparency, built-in llama.cpp/LoRA ecosystem, and modular durability with lower operational friction.",
-        "triggers": [
-          {
-            "anchor_id": "pi",
-            "status": "fresh",
-            "release_delta": true,
-            "breaking_signal": true
-          }
-        ]
-      },
       {
         "decision_id": "adr-why-llama-cpp-and-mlx",
         "title": "Use llama.cpp (NVIDIA/Cross-Platform) & MLX (Apple Silicon) Over Ollama Defaults",
@@ -206,97 +193,97 @@
       {
         "id": "google-ai-studio",
         "kind": "gateway",
-        "age_days": 23,
+        "age_days": 26,
         "ttl_days": 21
       },
       {
         "id": "zhipu-bigmodel",
         "kind": "gateway",
-        "age_days": 23,
+        "age_days": 26,
         "ttl_days": 21
       },
       {
         "id": "nvidia-nim",
         "kind": "gateway",
-        "age_days": 23,
+        "age_days": 26,
         "ttl_days": 21
       },
       {
         "id": "openrouter-free",
         "kind": "gateway",
-        "age_days": 23,
+        "age_days": 26,
         "ttl_days": 21
       },
       {
         "id": "groq-cloud",
         "kind": "gateway",
-        "age_days": 23,
+        "age_days": 26,
         "ttl_days": 21
       },
       {
         "id": "cloudflare-workers-ai",
         "kind": "gateway",
-        "age_days": 23,
+        "age_days": 26,
         "ttl_days": 21
       },
       {
         "id": "exa-search",
         "kind": "tool",
-        "age_days": 23,
+        "age_days": 26,
         "ttl_days": 21
       },
       {
         "id": "lm-link",
         "kind": "fabric",
-        "age_days": 23,
+        "age_days": 26,
         "ttl_days": 21
       },
       {
         "id": "pi-mobile-voice",
         "kind": "mobile",
-        "age_days": 23,
+        "age_days": 26,
         "ttl_days": 21
       },
       {
         "id": "google-antigravity",
         "kind": "harness",
-        "age_days": 23,
+        "age_days": 26,
         "ttl_days": 21
       },
       {
         "id": "rex",
         "kind": "tool",
-        "age_days": 23,
+        "age_days": 26,
         "ttl_days": 21
       },
       {
         "id": "wangp",
         "kind": "runtime",
-        "age_days": 23,
+        "age_days": 26,
         "ttl_days": 21
       },
       {
         "id": "comfy-mcp",
         "kind": "mcp",
-        "age_days": 23,
+        "age_days": 26,
         "ttl_days": 21
       },
       {
         "id": "comfyui-mcp",
         "kind": "mcp",
-        "age_days": 23,
+        "age_days": 26,
         "ttl_days": 21
       },
       {
         "id": "pi-obsidian-memory",
         "kind": "memory",
-        "age_days": 23,
+        "age_days": 26,
         "ttl_days": 21
       },
       {
         "id": "gondolin",
         "kind": "tool",
-        "age_days": 23,
+        "age_days": 26,
         "ttl_days": 21
       }
     ],

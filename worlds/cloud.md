@@ -9,7 +9,7 @@ order: 1
 [Home](../README.md) / Compute Worlds / Zero-Card Cloud
 
 <!-- swissknife:begin status-banner -->
-*Last verified: 2026-12-21 · 16 item(s) flagged for review · 10 upstream release(s) queued ([System Status](../STATUS.md)) · [For AI Agents (`llms.txt`)](../llms.txt)*
+*Last verified: 2026-12-24 · 16 item(s) flagged for review · 10 upstream release(s) queued ([System Status](../STATUS.md)) · [For AI Agents (`llms.txt`)](../llms.txt)*
 <!-- swissknife:end -->
 
 # Zero-Card Cloud

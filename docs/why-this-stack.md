@@ -8,7 +8,7 @@ order: 4
 [Home](../README.md) / Orientation / Why This Stack
 
 <!-- swissknife:begin status-banner -->
-*Last verified: 2026-12-21 · 16 item(s) flagged for review · 10 upstream release(s) queued ([System Status](../STATUS.md)) · [For AI Agents (`llms.txt`)](../llms.txt)*
+*Last verified: 2026-12-24 · 16 item(s) flagged for review · 10 upstream release(s) queued ([System Status](../STATUS.md)) · [For AI Agents (`llms.txt`)](../llms.txt)*
 <!-- swissknife:end -->
 
 # Why This Stack (Decision Records)
@@ -19,7 +19,7 @@ Every decision below states **serious alternatives evaluated**, **valid situatio
 
 <!-- swissknife:begin decisions-index -->
 <a id="adr-why-pi-and-opencode"></a>
-### Pair OpenCode (Newcomer Anchor) with Pi (Flagship Developer Kernel) (`Accepted`) *(review flagged — see Status)*
+### Pair OpenCode (Newcomer Anchor) with Pi (Flagship Developer Kernel) (`Accepted`)
 
 - **The job:** Give newcomers safe, frictionless local coding on day one while giving developers a minimal, infinitely mod-able harness.
 - **Current anchor:** [Pi Coding Agent (+ @earendil-works/pi-durable)](https://github.com/earendil-works/pi), [OpenCode CLI & Desktop](https://github.com/anomalyco/opencode)
