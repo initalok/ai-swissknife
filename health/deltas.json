@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-28",
   "deltas": {
     "release_updates": [
       {
@@ -14,7 +14,7 @@
         "id": "pi",
         "name": "Pi Coding Agent (+ @earendil-works/pi-durable)",
         "reviewed_release": "v1.7.0",
-        "latest_release": "v1.11.0",
+        "latest_release": "v1.12.0",
         "breaking_signal": false,
         "url": "https://github.com/earendil-works/pi"
       },
@@ -22,8 +22,8 @@
         "id": "hermes-agent",
         "name": "Hermes Agent",
         "reviewed_release": "v0.23.5",
-        "latest_release": "v1.1.0",
-        "breaking_signal": true,
+        "latest_release": "v1.1.2",
+        "breaking_signal": false,
         "url": "https://github.com/NousResearch/hermes-agent"
       },
       {
@@ -38,7 +38,7 @@
         "id": "wangp",
         "name": "WanGP v20.21 (One-Stop Low-VRAM Media Studio)",
         "reviewed_release": "manager-v0.1.21",
-        "latest_release": "manager-v0.1.25",
+        "latest_release": "manager-v0.1.26",
         "breaking_signal": false,
         "url": "https://github.com/deepbeepmeep/WanGP"
       },
@@ -70,7 +70,7 @@
         "id": "laya-05",
         "name": "Laya 0.5 (Multimodal System-1 Decision Model)",
         "reviewed_release": "v0.5.6",
-        "latest_release": "v0.6.0",
+        "latest_release": "v0.7.0",
         "breaking_signal": false,
         "url": "https://github.com/NandhaKishorM/laya"
       },
@@ -193,97 +193,97 @@
       {
         "id": "google-ai-studio",
         "kind": "gateway",
-        "age_days": 26,
+        "age_days": 30,
         "ttl_days": 21
       },
       {
         "id": "zhipu-bigmodel",
         "kind": "gateway",
-        "age_days": 26,
+        "age_days": 30,
         "ttl_days": 21
       },
       {
         "id": "nvidia-nim",
         "kind": "gateway",
-        "age_days": 26,
+        "age_days": 30,
         "ttl_days": 21
       },
       {
         "id": "openrouter-free",
         "kind": "gateway",
-        "age_days": 26,
+        "age_days": 30,
         "ttl_days": 21
       },
       {
         "id": "groq-cloud",
         "kind": "gateway",
-        "age_days": 26,
+        "age_days": 30,
         "ttl_days": 21
       },
       {
         "id": "cloudflare-workers-ai",
         "kind": "gateway",
-        "age_days": 26,
+        "age_days": 30,
         "ttl_days": 21
       },
       {
         "id": "exa-search",
         "kind": "tool",
-        "age_days": 26,
+        "age_days": 30,
         "ttl_days": 21
       },
       {
         "id": "lm-link",
         "kind": "fabric",
-        "age_days": 26,
+        "age_days": 30,
         "ttl_days": 21
       },
       {
         "id": "pi-mobile-voice",
         "kind": "mobile",
-        "age_days": 26,
+        "age_days": 30,
         "ttl_days": 21
       },
       {
         "id": "google-antigravity",
         "kind": "harness",
-        "age_days": 26,
+        "age_days": 30,
         "ttl_days": 21
       },
       {
         "id": "rex",
         "kind": "tool",
-        "age_days": 26,
+        "age_days": 30,
         "ttl_days": 21
       },
       {
         "id": "wangp",
         "kind": "runtime",
-        "age_days": 26,
+        "age_days": 30,
         "ttl_days": 21
       },
       {
         "id": "comfy-mcp",
         "kind": "mcp",
-        "age_days": 26,
+        "age_days": 30,
         "ttl_days": 21
       },
       {
         "id": "comfyui-mcp",
         "kind": "mcp",
-        "age_days": 26,
+        "age_days": 30,
         "ttl_days": 21
       },
       {
         "id": "pi-obsidian-memory",
         "kind": "memory",
-        "age_days": 26,
+        "age_days": 30,
         "ttl_days": 21
       },
       {
         "id": "gondolin",
         "kind": "tool",
-        "age_days": 26,
+        "age_days": 30,
         "ttl_days": 21
       }
     ],
