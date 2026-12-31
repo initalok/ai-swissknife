@@ -2,7 +2,7 @@
 
 # System Status & Upstream Momentum Ledger
 
-Snapshot date: **2026-12-28** · Tracked entries: **68** (68 eligible for `llms.txt`) · Workflow slots: **13** · Active decisions: **10**.
+Snapshot date: **2026-12-31** · Tracked entries: **68** (68 eligible for `llms.txt`) · Workflow slots: **13** · Active decisions: **10**.
 
 This ledger is maintained automatically by the rolling link and upstream release verifier. Healthy handbook pages stay quiet; release updates, stale links, and flagged decisions collect here.
 
@@ -11,7 +11,7 @@ This ledger is maintained automatically by the rolling link and upstream release
 | Signal | Count | Meaning |
 | :--- | :---: | :--- |
 | Upstream release updates | 10 | Tracked anchor shipped a newer GitHub release than last reviewed. |
-| Decision records to review | 7 | An accepted ADR's anchor degraded, went stale, or had a breaking release. |
+| Decision records to review | 8 | An accepted ADR's anchor degraded, went stale, or had a breaking release. |
 | Upstream dependency alerts | 0 | A base model or harness adapted by a LoRA has changed or degraded. |
 | Needs re-verification | 16 | Past review window; automatically omitted from `llms.txt`. |
 | Approaching review window | 0 | Past 75% of scheduled review interval; still active. |
@@ -21,19 +21,20 @@ This ledger is maintained automatically by the rolling link and upstream release
 
 | Anchor | Last Reviewed | Latest Upstream | Breaking Keyword? |
 | :--- | :--- | :--- | :---: |
-| [OpenCode CLI & Desktop](https://github.com/anomalyco/opencode) | `v2.4.2` | `v2.6.7` | No |
+| [OpenCode CLI & Desktop](https://github.com/anomalyco/opencode) | `v2.4.2` | `v2.7.0` | Yes |
 | [Pi Coding Agent (+ @earendil-works/pi-durable)](https://github.com/earendil-works/pi) | `v1.7.0` | `v1.12.0` | No |
 | [Hermes Agent](https://github.com/NousResearch/hermes-agent) | `v0.23.5` | `v1.1.2` | No |
 | [llama.cpp (Mainline GGUF Server & Router)](https://github.com/ggml-org/llama.cpp) | `v1.1.0` | `v1.2.0` | Yes |
-| [WanGP v20.21 (One-Stop Low-VRAM Media Studio)](https://github.com/deepbeepmeep/WanGP) | `manager-v0.1.21` | `manager-v0.1.26` | No |
+| [WanGP v20.21 (One-Stop Low-VRAM Media Studio)](https://github.com/deepbeepmeep/WanGP) | `manager-v0.1.21` | `manager-v0.1.27` | No |
 | [ComfyUI (Comfy-Org Programmable Node Graph)](https://github.com/Comfy-Org/ComfyUI) | `v0.46.0` | `v0.50.0` | No |
 | [Comfy-Org Official comfy-mcp (Local & Cloud)](https://github.com/Comfy-Org/comfy-mcp) | `v0.11.0` | `v0.14.0` | No |
 | [Obsidian Official Agent Skills (1.2.3 + defuddle + obsidian-headless)](https://github.com/obsidianmd/obsidian-skills) | `1.2.3` | `1.2.4` | No |
-| [Laya 0.5 (Multimodal System-1 Decision Model)](https://github.com/NandhaKishorM/laya) | `v0.5.6` | `v0.7.0` | No |
+| [Laya 0.5 (Multimodal System-1 Decision Model)](https://github.com/NandhaKishorM/laya) | `v0.5.6` | `v0.7.1` | No |
 | [nolabs-ai/nono v0.82 (macOS Seatbelt & Linux Landlock Sandbox)](https://github.com/nolabs-ai/nono) | `v0.82.0` | `v0.84.0` | No |
 
 ## Decision Records Flagged for Review
 
+- **[Pair OpenCode (Newcomer Anchor) with Pi (Flagship Developer Kernel)](docs/why-this-stack.md#adr-why-pi-and-opencode)** — Reversal trigger: *Another MIT-licensed harness matches Pi's transparency, built-in llama.cpp/LoRA ecosystem, and modular durability with lower operational friction.*
 - **[Use llama.cpp (NVIDIA/Cross-Platform) & MLX (Apple Silicon) Over Ollama Defaults](docs/why-this-stack.md#adr-why-llama-cpp-and-mlx)** — Reversal trigger: *Ollama defaults to agent-safe context sizes (>=32K) and resolves /v1 tool-calling stability, or a unified engine surpasses both llama.cpp and MLX.*
 - **[Split Local Media Into Turnkey Low-VRAM (WanGP) vs. Programmable Agent Engine (ComfyUI + MCP)](docs/why-this-stack.md#adr-why-wangp-and-comfyui)** — Reversal trigger: *ComfyUI matches WanGP's out-of-the-box 6-8GB VRAM memory management, or a newer permissive open video model supersedes Wan 2.2 on 16GB cards.*
 - **[Anchor Zero-Card Cloud on Google AI Studio (Gemini 4 Hydrogen) & Antigravity](docs/why-this-stack.md#adr-why-google-cloud)** — Reversal trigger: *Google requires a credit card on AI Studio Free Tier or reduces free token throughput below multi-step coding agent viability.*
@@ -62,29 +63,29 @@ This ledger is maintained automatically by the rolling link and upstream release
 | [pi-mobile (Multi-Box Tailscale HTTPS & Voice Mode)](https://pi.dev/packages/pi-mobile) | `mobile` | `stale` | 2026-11-28 | 21d | Not yet probed |
 | [ayagmar/pi-mobile (Native Android Compose Client)](https://github.com/ayagmar/pi-mobile) | `mobile` | `fresh` | 2026-11-28 | 60d | 2026-10-03 |
 | [smixs/pi-durable-telegram (Durable Async Telegram Bot)](https://github.com/smixs/pi-durable-telegram) | `mobile` | `fresh` | 2026-11-28 | 60d | 2026-12-22 |
-| [dzianisv/opencode-mobile (Android HITL Client)](https://github.com/dzianisv/opencode-mobile) | `mobile` | `fresh` | 2026-11-28 | 60d | 2026-12-24 |
-| [ntfy (One-Way HOOTL Awareness Pings)](https://github.com/binwiederhier/ntfy) | `mobile` | `fresh` | 2026-11-28 | 120d | 2026-12-28 |
+| [dzianisv/opencode-mobile (Android HITL Client)](https://github.com/dzianisv/opencode-mobile) | `mobile` | `fresh` | 2026-11-28 | 60d | 2026-12-30 |
+| [ntfy (One-Way HOOTL Awareness Pings)](https://github.com/binwiederhier/ntfy) | `mobile` | `fresh` | 2026-11-28 | 120d | 2026-12-31 |
 | [Google Antigravity ($0 Individual Tier)](https://antigravity.google/) | `harness` | `stale` | 2026-11-28 | 21d | Not yet probed |
-| [OpenCode CLI & Desktop](https://github.com/anomalyco/opencode) | `harness` | `fresh` | 2026-11-28 | 120d | `v2.6.7` |
+| [OpenCode CLI & Desktop](https://github.com/anomalyco/opencode) | `harness` | `fresh` | 2026-11-28 | 120d | `v2.7.0` |
 | [Pi Coding Agent (+ @earendil-works/pi-durable)](https://github.com/earendil-works/pi) | `harness` | `fresh` | 2026-11-28 | 120d | `v1.12.0` |
 | [Hermes Agent](https://github.com/NousResearch/hermes-agent) | `harness` | `fresh` | 2026-11-28 | 60d | `v1.1.2` |
 | [llama.cpp (Mainline GGUF Server & Router)](https://github.com/ggml-org/llama.cpp) | `runtime` | `fresh` | 2026-11-28 | 120d | `v1.2.0` |
 | [Apple MLX (mlx-lm)](https://github.com/ml-explore/mlx-lm) | `runtime` | `fresh` | 2026-11-28 | 120d | `v0.32.2` |
-| [Unsloth Runtime & Studio](https://github.com/unslothai/unsloth) | `runtime` | `fresh` | 2026-11-28 | 60d | 2026-12-28 |
+| [Unsloth Runtime & Studio](https://github.com/unslothai/unsloth) | `runtime` | `fresh` | 2026-11-28 | 60d | 2026-12-31 |
 | [Rex Terminal & Persistent Session Server (Superlogical)](https://www.superlogical.com/rex/docs/installation) | `tool` | `stale` | 2026-11-28 | 21d | Not yet probed |
-| [WanGP v20.21 (One-Stop Low-VRAM Media Studio)](https://github.com/deepbeepmeep/WanGP) | `runtime` | `stale` | 2026-11-28 | 21d | `manager-v0.1.26` |
+| [WanGP v20.21 (One-Stop Low-VRAM Media Studio)](https://github.com/deepbeepmeep/WanGP) | `runtime` | `stale` | 2026-11-28 | 21d | `manager-v0.1.27` |
 | [ComfyUI (Comfy-Org Programmable Node Graph)](https://github.com/Comfy-Org/ComfyUI) | `runtime` | `fresh` | 2026-11-28 | 60d | `v0.50.0` |
 | [Comfy-Org Official comfy-mcp (Local & Cloud)](https://github.com/Comfy-Org/comfy-mcp) | `mcp` | `stale` | 2026-11-28 | 21d | `v0.14.0` |
-| [artokun/comfyui-mcp (Power-User Control Plane)](https://github.com/artokun/comfyui-mcp) | `mcp` | `stale` | 2026-11-28 | 21d | 2026-12-28 |
+| [artokun/comfyui-mcp (Power-User Control Plane)](https://github.com/artokun/comfyui-mcp) | `mcp` | `stale` | 2026-11-28 | 21d | 2026-12-29 |
 | [Wan 2.2 (5B & A14B Apache-2.0 Video)](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B) | `model` | `fresh` | 2026-11-28 | 120d | 2025-08-07 |
 | [Qwen-Image-2.1 (7B DiT Native RGBA)](https://huggingface.co/Qwen/Qwen-Image-2.1) | `model` | `fresh` | 2026-11-28 | 120d | 2026-09-30 |
-| [HeyGen Hyperframes](https://github.com/heygen-com/hyperframes) | `tool` | `fresh` | 2026-11-28 | 60d | 2026-12-28 |
+| [HeyGen Hyperframes](https://github.com/heygen-com/hyperframes) | `tool` | `fresh` | 2026-11-28 | 60d | 2026-12-31 |
 | [Gradium Phonon 31M WebGPU TTS](https://github.com/blixt/phonon) | `tool` | `fresh` | 2026-11-28 | 120d | 2026-12-20 |
 | [Microsoft Playwright MCP](https://github.com/microsoft/playwright-mcp) | `mcp` | `fresh` | 2026-11-28 | 60d | 2026-12-28 |
-| [Upstash Context7 (ctx7 & @upstash/context7-pi)](https://github.com/upstash/context7) | `mcp` | `fresh` | 2026-11-28 | 60d | 2026-12-28 |
-| [Sentry MobileBuildMCP](https://github.com/getsentry/MobileBuildMCP) | `mcp` | `fresh` | 2026-11-28 | 60d | 2026-12-23 |
-| [obra/superpowers (15-Skill Engineering Pack)](https://github.com/obra/superpowers) | `tool` | `fresh` | 2026-11-28 | 60d | 2026-12-25 |
-| [nicobailon/pi-mcp-adapter (Lazy & Semantic MCP)](https://github.com/nicobailon/pi-mcp-adapter) | `mcp` | `fresh` | 2026-11-28 | 60d | 2026-11-21 |
+| [Upstash Context7 (ctx7 & @upstash/context7-pi)](https://github.com/upstash/context7) | `mcp` | `fresh` | 2026-11-28 | 60d | 2026-12-31 |
+| [Sentry MobileBuildMCP](https://github.com/getsentry/MobileBuildMCP) | `mcp` | `fresh` | 2026-11-28 | 60d | 2026-12-30 |
+| [obra/superpowers (15-Skill Engineering Pack)](https://github.com/obra/superpowers) | `tool` | `fresh` | 2026-11-28 | 60d | 2026-12-31 |
+| [nicobailon/pi-mcp-adapter (Lazy & Semantic MCP)](https://github.com/nicobailon/pi-mcp-adapter) | `mcp` | `fresh` | 2026-11-28 | 60d | 2026-12-31 |
 | [Obsidian Official Agent Skills (1.2.3 + defuddle + obsidian-headless)](https://github.com/obsidianmd/obsidian-skills) | `memory` | `fresh` | 2026-11-28 | 60d | `1.2.4` |
 | [tobi/qmd (Local BM25 + Vector Markdown Search & MCP)](https://github.com/tobi/qmd) | `memory` | `fresh` | 2026-11-28 | 60d | 2026-12-19 |
 | [pi-obsidian-memory (KV-Cache-Stable Vault Memory for Pi)](https://github.com/the-matt-moo/pi-obsidian-memory) | `memory` | `stale` | 2026-11-28 | 21d | 2026-12-24 |
@@ -93,7 +94,7 @@ This ledger is maintained automatically by the rolling link and upstream release
 | [Gemma 4 Family (12B Tri-Modal & 26B-A4B Vision)](https://ai.google.dev/gemma) | `model` | `fresh` | 2026-11-28 | 120d | Not yet probed |
 | [NousResearch Hermes 4 (14B / 4.3-36B Neutral)](https://huggingface.co/NousResearch/Hermes-4-14B) | `model` | `fresh` | 2026-11-28 | 120d | 2026-01-09 |
 | [Inkling 2 Mini (26.4B Looped Transformer MoE)](https://huggingface.co/unsloth/Inkling-2-Mini-GGUF) | `model` | `fresh` | 2026-11-28 | 60d | 2026-11-23 |
-| [Laya 0.5 (Multimodal System-1 Decision Model)](https://github.com/NandhaKishorM/laya) | `model` | `fresh` | 2026-11-28 | 120d | `v0.7.0` |
+| [Laya 0.5 (Multimodal System-1 Decision Model)](https://github.com/NandhaKishorM/laya) | `model` | `fresh` | 2026-11-28 | 120d | `v0.7.1` |
 | [Qwen3.8-27B Pi Specialist LoRA (~319 MB)](https://huggingface.co/harness-hub/Qwen3.8-27B-pi-adapted-GGUF) | `adapter` | `fresh` | 2026-11-28 | 120d | 2026-11-27 |
 | [Qwen3.8-27B Rank-96 Super-Adapter (HF Harness Hub)](https://huggingface.co/harness-hub/Qwen3.8-27B-super-adapter) | `adapter` | `fresh` | 2026-11-28 | 120d | 2026-11-27 |
 | [Qwen3.8-27B 26MB Uncensored LoRA (Rank-3)](https://huggingface.co/Securelayer7/Qwen3.8-27B-Uncensored-Abliterated) | `adapter` | `fresh` | 2026-11-28 | 60d | 2026-08-21 |
@@ -111,7 +112,7 @@ This ledger is maintained automatically by the rolling link and upstream release
 | [DeepSeek-OCR-2 (3B Visual Causal Flow)](https://huggingface.co/deepseek-ai/DeepSeek-OCR-2) | `model` | `fresh` | 2026-11-28 | 120d | 2026-02-03 |
 | [Fish Audio Drama 3 (35B-A3B Multi-Speaker TTS)](https://huggingface.co/fishaudio/drama-3) | `model` | `fresh` | 2026-11-28 | 60d | 2026-12-22 |
 | [Lightricks LTX-2.5 (22B Distilled Video + Synchronized Audio)](https://huggingface.co/Lightricks/LTX-2.5) | `model` | `fresh` | 2026-11-28 | 60d | 2026-11-26 |
-| [Hugging Face safeagents Proxy](https://github.com/huggingface/safeagents) | `tool` | `fresh` | 2026-11-28 | 60d | 2026-12-21 |
+| [Hugging Face safeagents Proxy](https://github.com/huggingface/safeagents) | `tool` | `fresh` | 2026-11-28 | 60d | 2026-12-30 |
 | [earendil-works/gondolin (libkrun Micro-VM + Secret Proxy)](https://github.com/earendil-works/gondolin) | `tool` | `stale` | 2026-11-28 | 21d | 2026-12-21 |
 | [nolabs-ai/nono v0.82 (macOS Seatbelt & Linux Landlock Sandbox)](https://github.com/nolabs-ai/nono) | `tool` | `fresh` | 2026-11-28 | 60d | `v0.84.0` |
 
@@ -121,13 +122,13 @@ This ledger is maintained automatically by the rolling link and upstream release
 | :--- | :--- | :--- | :--- | :--- |
 | [LaurieWired GhidraMCP](https://github.com/LaurieWired/GhidraMCP) | `specialist:reverse-engineering` | `fresh` | 2026-11-28 | 2026-10-10 |
 | [LLNL OGhidra](https://github.com/LLNL/OGhidra) | `specialist:reverse-engineering` | `fresh` | 2026-11-28 | 2026-12-21 |
-| [zhuyansen/awesome-ai-reverse-engineering](https://github.com/zhuyansen/awesome-ai-reverse-engineering) | `specialist:reverse-engineering:upstream` | `fresh` | 2026-11-28 | 2026-12-27 |
-| [CoplayDev Unity MCP](https://github.com/CoplayDev/unity-mcp) | `specialist:game-dev-3d` | `fresh` | 2026-11-28 | 2026-12-28 |
-| [ahujasid Blender MCP](https://github.com/ahujasid/blender-mcp) | `specialist:game-dev-3d` | `fresh` | 2026-11-28 | 2026-12-21 |
+| [zhuyansen/awesome-ai-reverse-engineering](https://github.com/zhuyansen/awesome-ai-reverse-engineering) | `specialist:reverse-engineering:upstream` | `fresh` | 2026-11-28 | 2026-12-30 |
+| [CoplayDev Unity MCP](https://github.com/CoplayDev/unity-mcp) | `specialist:game-dev-3d` | `fresh` | 2026-11-28 | 2026-12-31 |
+| [ahujasid Blender MCP](https://github.com/ahujasid/blender-mcp) | `specialist:game-dev-3d` | `fresh` | 2026-11-28 | 2026-12-29 |
 | [Microsoft TRELLIS v1 (MIT 16GB 3D)](https://github.com/microsoft/TRELLIS) | `specialist:game-dev-3d:upstream` | `fresh` | 2026-11-28 | 2026-10-27 |
-| [Postiz](https://github.com/gitroomhq/postiz-app) | `specialist:growth-and-social` | `fresh` | 2026-11-28 | 2026-12-28 |
-| [blader/humanizer](https://github.com/blader/humanizer) | `specialist:growth-and-social` | `fresh` | 2026-11-28 | 2026-12-24 |
-| [ericosiu/ai-marketing-skills](https://github.com/ericosiu/ai-marketing-skills) | `specialist:growth-and-social:upstream` | `fresh` | 2026-11-28 | 2026-12-27 |
+| [Postiz](https://github.com/gitroomhq/postiz-app) | `specialist:growth-and-social` | `fresh` | 2026-11-28 | 2026-12-31 |
+| [blader/humanizer](https://github.com/blader/humanizer) | `specialist:growth-and-social` | `fresh` | 2026-11-28 | 2026-12-30 |
+| [ericosiu/ai-marketing-skills](https://github.com/ericosiu/ai-marketing-skills) | `specialist:growth-and-social:upstream` | `fresh` | 2026-11-28 | 2026-12-29 |
 | [NousResearch Hermes 4 (Neutral Alignment)](https://huggingface.co/NousResearch/Hermes-4-14B) | `specialist:unfiltered-sovereign` | `fresh` | 2026-11-28 | 2026-01-09 |
 | [Securelayer7 Qwen3.8-27B 26MB Uncensored LoRA](https://huggingface.co/Securelayer7/Qwen3.8-27B-Uncensored-Abliterated) | `specialist:unfiltered-sovereign` | `fresh` | 2026-11-28 | 2026-08-21 |
 | [huihui-ai/Huihui-Qwen3.8-27B-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated) | `specialist:unfiltered-sovereign:upstream` | `fresh` | 2026-11-28 | 2026-08-24 |
